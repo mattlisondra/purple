@@ -74,7 +74,9 @@ for (const name of names) {
 // The private files are published only encrypted (tools/seal.cjs); the plain copies stay on Matthew's computer.
 // Every sealed file must use the same salt, so one password unlocks every page.
 let firstSalt = null
-for (const [plain, sealed, required] of [['project.json', 'project.enc.json', true], ['locations.json', 'locations.enc.json', false]]) {
+const appFiles = require('./applications.cjs').files()
+for (const [plain, sealed, required] of [['project.json', 'project.enc.json', true], ['locations.json', 'locations.enc.json', false], ['applications/', 'applications.enc.json', false]]) {
+  const isApps = plain === 'applications/'
   const SEALED = path.join(ROOT, 'data', sealed), PLAIN = path.join(ROOT, 'data', plain)
   if (!fs.existsSync(SEALED)) { if (required) problems.push(sealed + ': missing (run node tools/seal.cjs)'); continue }
   try {
@@ -83,7 +85,11 @@ for (const [plain, sealed, required] of [['project.json', 'project.enc.json', tr
     else if (firstSalt && box.salt !== firstSalt) problems.push(sealed + ': sealed with a different salt from project.enc.json; run node tools/seal.cjs to re-seal both')
     else firstSalt = firstSalt || box.salt
   } catch (e) { problems.push(sealed + ': not valid JSON (' + e.message + ')') }
-  if (fs.existsSync(PLAIN)) {
+  if (isApps) {
+    try { require('./applications.cjs').load() } catch (e) { problems.push('applications/: ' + e.message) }
+    if (appFiles.some(f => fs.statSync(f).mtimeMs > fs.statSync(SEALED).mtimeMs + 1000))
+      console.log('Note: an application changed after it was sealed. Run node tools/seal.cjs so the page shows the change.')
+  } else if (fs.existsSync(PLAIN)) {
     try { JSON.parse(fs.readFileSync(PLAIN, 'utf8').replace(/^\uFEFF/, '')) } catch (e) { problems.push(plain + ': not valid JSON (' + e.message + ')') }
     if (fs.statSync(PLAIN).mtimeMs > fs.statSync(SEALED).mtimeMs + 1000)
       console.log('Note: data/' + plain + ' changed after it was sealed. Run node tools/seal.cjs so the pages show the change.')

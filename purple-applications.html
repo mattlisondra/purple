@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en" class="locked">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>PURPLE | Applications</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%233d1f73'/%3E%3Ccircle cx='16' cy='17' r='8' fill='%23c084fc'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/purple.css">
+</head>
+<body data-page="applications">
+
+<div class="gate">
+  <form id="gateForm" autocomplete="off">
+    <span class="wm">PURPLE</span>
+    <p>Applications in progress for PURPLE. Enter the password to continue.</p>
+    <input id="gatePw" type="password" placeholder="Password" aria-label="Password" autocomplete="current-password">
+    <button type="submit">Enter</button>
+    <div class="err" id="gateErr"></div>
+  </form>
+</div>
+
+<div class="app">
+<header class="top">
+  <span class="wm">PURPLE</span>
+  <nav class="pages"><a href="purple-funding.html">Funding</a><a href="purple-competitions.html">Competitions</a><a href="purple-locations.html">Locations</a><a href="purple-applications.html" class="on">Applications</a></nav>
+  <nav class="tabs">
+    <button class="tab on" data-tab="form">The form</button>
+    <button class="tab" data-tab="support">Support files</button>
+    <button class="tab" data-tab="checks">Before you submit</button>
+  </nav>
+  <span class="sp"></span>
+  <button class="tb" id="printBtn">Print</button>
+  <button class="tb" id="lockBtn">Lock</button>
+</header>
+<div class="banner" id="banner"></div>
+<main class="narrow">
+  <div id="pick" class="apicks"></div>
+  <div id="head"></div>
+  <section id="tab-form"><div id="form"></div></section>
+  <section id="tab-support" hidden><div id="support"></div></section>
+  <section id="tab-checks" hidden><div id="checks"></div></section>
+</main>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="assets/applications.js"></script>
+</body>
+</html>

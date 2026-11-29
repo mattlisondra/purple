@@ -9,6 +9,8 @@
 data/project.json
 # The scene breakdown, locations (with a home address) and schedule: published only as data/locations.enc.json.
 data/locations.json
+# Applications in progress (answers, CV, script excerpts): published only as data/applications.enc.json.
+applications/
 # Research scratch files
 new*.json
 research/
