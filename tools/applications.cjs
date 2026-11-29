@@ -53,6 +53,7 @@ function check(a) {
   notes.push(`  budget: revenue ${money(rev)}, expenses ${money(exp)}`);
   if (rev !== a.total) problems.push(`${a.id}: revenues add to ${money(rev)}, not ${money(a.total)}`);
   if (exp !== a.total) problems.push(`${a.id}: expenses add to ${money(exp)}, not ${money(a.total)}`);
+  for (const d of a.schedule || []) if (a.start && (d.iso < a.start || d.iso > a.end)) problems.push(`${a.id}: schedule day ${d.id} (${d.iso}) is outside the project dates`);
   const cc = a.budget.revenue[0].lines[0];
   if (cc.amount !== a.request) problems.push(`${a.id}: the request line is ${money(cc.amount)} but request is ${money(a.request)}`);
   for (const g of a.budget.revenue.concat(a.budget.expenses)) for (const l of g.lines) {
@@ -92,6 +93,18 @@ function asText(a) {
       out.push(v);
       if (f.note) out.push(`(Note: ${f.note})`);
     }
+  }
+  if (a.plan) {
+    head('Plan');
+    out.push(a.plan.note);
+    for (const p of a.plan.phases) out.push('', `${p.when}${p.spend ? '  [' + p.spend + ']' : ''}`, '   ' + p.what);
+    out.push('', 'Care and safety:');
+    for (const c of a.plan.care) out.push('- ' + c);
+    out.push('', 'Funding:');
+    for (const f of a.plan.funding) out.push(`- ${f[0]}: ${money(f[1])} (${f[2]})`);
+    head('Day by day');
+    for (const d of a.schedule) out.push(`${d.date}  ${d.id}  ${d.travel ? 'travel' : d.hours}${d.pages ? '  ' + d.pages + ' pages' : ''}`, `   ${d.title} (${d.where})` + (d.child ? `
+   Child: ${d.child}` : ''));
   }
   head('Support material');
   out.push(a.support.intro);

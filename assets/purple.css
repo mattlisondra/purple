@@ -437,3 +437,17 @@ button.amt:hover { border-color: var(--purple); }
   table.bud tr { border-bottom: 1px solid var(--line); }
 }
 @media print { .fq button, .fc button, #pick, .apicks, button[data-copyall], button[data-download] { display: none !important; } .field textarea { display: block; } }
+
+table.phase-t td, table.fund-t td, table.days-t td { font-size: 12.5px; line-height: 1.5; }
+td.when { white-space: nowrap; font-weight: 600; }
+table.days-t td.hrs { white-space: nowrap; font-variant-numeric: tabular-nums; }
+table.days-t td.kid { color: #7a4c10; min-width: 180px; }
+table.days-t tr.travel td { color: var(--muted); background: var(--wash); }
+table.phase-t td.spend { min-width: 90px; }
+@media (max-width: 720px) {
+  table.days-t thead, table.phase-t thead { display: none; }
+  table.days-t tr, table.phase-t tr { display: block; border-bottom: 1px solid var(--line2); padding: 7px 0; }
+  table.days-t td, table.phase-t td { display: block; border-bottom: 0; padding: 2px 0; min-width: 0; }
+  table.days-t td.hrs { white-space: normal; }
+  td.when { white-space: normal; }
+}

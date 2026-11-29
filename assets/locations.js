@@ -327,9 +327,9 @@
   }
   function renderBudget() {
     var Bd = D.budget; if (!Bd) { $('budget').innerHTML = '<div class="empty">No budget versions yet.</div>'; return; }
-    var vs = Bd.versions, cur = ui.bv && vs.some(function (v) { return v.id === ui.bv; }) ? ui.bv : 'v3';
+    var vs = Bd.versions, cur = ui.bv && vs.some(function (v) { return v.id === ui.bv; }) ? ui.bv : (vs.some(function (v) { return v.id === 'v5'; }) ? 'v5' : 'v3');
     var h = '<div class="panel"><h2>Budget versions</h2>' + (Bd.intro || []).map(function (t) { return '<p>' + rich(t) + '</p>'; }).join('') + '</div>';
-    h += '<div class="panel"><h2>The versions side by side</h2><p class="muted">Production by arc at its real cost; "At the shoot" is the cash needed while shooting; post-production is $16,000 in every version. Click a row to open it.</p><div class="tablewrap"><table class="t bcomp"><thead><tr><th>Version</th><th class="n">Shoot days</th>' +
+    h += '<div class="panel"><h2>The versions side by side</h2><p class="muted">Production by arc at its real cost; "At the shoot" is the cash needed while shooting; post-production is $16,000 in v1 to v4 (your spreadsheet). Click a row to open it.</p><div class="tablewrap"><table class="t bcomp"><thead><tr><th>Version</th><th class="n">Shoot days</th>' +
       ARC_ORDER.map(function (a) { return '<th class="n">' + esc(arcName(a)) + '</th>'; }).join('') + '<th class="n">Insurance, contingency</th><th class="n">Production</th><th class="n">At the shoot</th><th class="n">Later</th><th class="n">In kind</th><th class="n">Total cash with post</th></tr></thead><tbody>' +
       vs.map(function (v) {
         var p = v.totals.production;
@@ -352,8 +352,10 @@
       }).join('') + '</div>';
     }
     if (v.cashNote) h += '<p>' + rich(v.cashNote) + '</p>';
+    if ((v.funding || []).length) h += '<h3>Where the money comes from</h3><div class="tablewrap"><table class="t btab"><thead><tr><th>Source</th><th class="n">Amount</th><th>Status</th></tr></thead><tbody>' + v.funding.map(function (f) { return '<tr><td>' + esc(f[0]) + '</td><td class="n">' + money(f[1]) + '</td><td>' + esc(f[2]) + '</td></tr>'; }).join('') + '</tbody></table></div>';
     if ((v.rules || []).length) h += '<h3>How the cash fits</h3><ul class="princ">' + v.rules.map(function (t) { return '<li>' + rich(t) + '</li>'; }).join('') + '</ul>';
     if (v.schedule) h += '<h3>Day by day</h3><p>The full day-by-day plan is the <button class="lnk" data-gosched="east">Schedule tab</button>.</p>';
+    if (v.dateNote) h += '<h3>Day by day</h3><p>' + rich(v.dateNote) + ' <a class="lk" href="purple-applications.html">Applications page</a></p>';
     if ((v.dayplan || []).length) h += '<h3>Day by day</h3><table class="t dplan"><tbody>' + v.dayplan.map(function (d) { return '<tr><td class="tm"><span class="dotarc arc-' + esc(d.arc) + '"></span>' + esc(d.label) + '</td><td>' + esc(d.text) + '</td></tr>'; }).join('') + '</tbody></table>';
     if ((v.cuts || []).length) h += '<h3>What is cut or simplified (compared with the full plan)</h3><ul class="princ">' + v.cuts.map(function (t) { return '<li>' + rich(t) + '</li>'; }).join('') + '</ul>';
     h += '<h3>Breakdown by arc</h3>';
@@ -363,11 +365,11 @@
     });
     if (v.all.lines.length) h += '<details class="barc" open><summary><b>Whole production</b><span class="bt">' + money(v.all.t.total) + '</span></summary>' + budgetTable(v.all.lines, split) + '</details>';
     h += sumRow('Production', p, split);
-    h += '<details class="barc"><summary><b>Post-production</b> <span class="muted">(the same in every version)</span><span class="bt">' + money(v.post.t.total) + '</span></summary>' + budgetTable(v.post.lines, false) + '</details>';
+    h += '<details class="barc"><summary><b>Post-production</b> <span class="muted">' + (v.rates ? '(fair-pay rates)' : '(the same in v1 to v4)') + '</span><span class="bt">' + money(v.post.t.total) + '</span></summary>' + budgetTable(v.post.lines, false) + '</details>';
     h += '<div class="bsum grand"><b>Total</b><span>' + money(v.totals.grand) + '</span><span class="muted">cash needed ' + money0(v.totals.cash) + '</span></div>';
     if ((v.notes || []).length) h += '<ul class="lnotes">' + v.notes.map(function (t) { return '<li>' + rich(t) + '</li>'; }).join('') + '</ul>';
     h += '</div>';
-    h += '<div class="panel"><h2>Rates used</h2><p class="muted">From Budget Breakdown v6. All cast non-ACTRA.</p><table class="t"><tbody>' + (Bd.rates || []).map(function (r) { return '<tr><td>' + esc(r[0]) + '</td><td>' + esc(r[1]) + '</td></tr>'; }).join('') + '</tbody></table></div>';
+    h += '<div class="panel"><h2>Rates used</h2><p class="muted">' + (v.rates ? 'The rates in this version. All cast non-ACTRA.' : 'From Budget Breakdown v6. All cast non-ACTRA.') + '</p><table class="t"><tbody>' + (v.rates || Bd.rates || []).map(function (r) { return '<tr><td>' + esc(r[0]) + '</td><td>' + esc(r[1]) + '</td></tr>'; }).join('') + '</tbody></table></div>';
     $('budget').innerHTML = h;
   }
 

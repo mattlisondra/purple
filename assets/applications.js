@@ -138,7 +138,8 @@
   }
   function renderBlankCount() {
     var c = blankCount(), el = $('bcount');
-    if (el) { el.textContent = c.n + ' of ' + c.of + ' required blanks filled'; el.className = 'tag ' + (c.n === c.of ? 'open' : 'soon'); }
+    if (el && !c.of) el.hidden = true;
+    else if (el) { el.textContent = c.n + ' of ' + c.of + ' required blanks filled'; el.className = 'tag ' + (c.n === c.of ? 'open' : 'soon'); }
   }
   function blankField(b) {
     var v = my().blanks[b.key] || '';
@@ -189,7 +190,8 @@
     return h;
   }
   function renderForm() {
-    var h = '<div class="panel" id="blanks"><h2>Fill these first</h2><p class="muted">Only you know these. They go into the answers below as you type, and are saved in this browser only.</p><div class="tags"><span id="bcount" class="tag"></span></div><div class="blanks">' +
+    var need = blankCount().of;
+    var h = '<div class="panel" id="blanks"><h2>' + (need ? 'Fill these first' : 'Optional extras') + '</h2><p class="muted">' + (need ? 'Only you know these.' : 'The answers are complete without these.') + ' What you type goes into the answers below, and is saved in this browser only.</p><div class="tags"><span id="bcount" class="tag"></span></div><div class="blanks">' +
       A.blanks.map(blankField).join('') + '</div></div>';
     h += '<div class="jump">' + A.sections.map(function (s) { return '<button class="b small" data-jump="s-' + esc(s.id) + '">' + esc(s.title) + '</button>'; }).join('') + '</div>';
     A.sections.forEach(function (s) {
@@ -211,6 +213,28 @@
     });
     if ($('budget')) $('budget').innerHTML = budgetHtml();
     renderBlankCount();
+  }
+
+  // ---------- schedule and plan ----------
+  function table(head, rows, cls) {
+    return '<div class="tablewrap"><table class="t ' + cls + '"><thead><tr>' + head.map(function (x) { return '<th>' + esc(x) + '</th>'; }).join('') + '</tr></thead><tbody>' + rows + '</tbody></table></div>';
+  }
+  function renderPlan() {
+    var P = A.plan;
+    if (!P) { $('plan').innerHTML = '<div class="empty">No schedule for this application.</div>'; return; }
+    var h = '<div class="panel"><h2>The plan</h2><p class="muted">' + esc(P.note) + '</p>' + table(['When', 'What happens', 'Spend'], P.phases.map(function (p) {
+      return '<tr><td class="when">' + esc(p.when) + '</td><td>' + esc(p.what) + '</td><td class="spend">' + esc(p.spend || '') + '</td></tr>';
+    }).join(''), 'phase-t') + '</div>';
+    h += '<div class="panel"><h2>Care and safety</h2><ul class="facts">' + P.care.map(function (c) { return '<li>' + esc(c) + '</li>'; }).join('') + '</ul></div>';
+    h += '<div class="panel"><h2>Where the money comes from</h2>' + table(['Source', 'Amount', 'Status'], P.funding.map(function (f) {
+      return '<tr><td>' + esc(f[0]) + '</td><td class="n">' + money(f[1]) + '</td><td>' + esc(f[2]) + '</td></tr>';
+    }).join('') + '<tr class="sum"><td>Total</td><td class="n">' + money(P.total) + '</td><td></td></tr>', 'fund-t') + '</div>';
+    var shoot = A.schedule.filter(function (d) { return !d.travel; }).length;
+    h += '<div class="panel"><h2>Day by day</h2><p class="muted">' + shoot + ' shoot days. The hour-by-hour plan for each day is on the <a href="purple-locations.html">Locations page</a>, Schedule tab.</p>' +
+      table(['Date', 'Hours', 'What and where', 'Aiden and children'], A.schedule.map(function (d) {
+        return '<tr class="' + (d.travel ? 'travel' : '') + '"><td class="when"><b>' + esc(d.date) + '</b><div class="muted">' + esc(d.id + ' · ' + d.block) + '</div></td><td class="hrs">' + (d.travel ? 'Travel' : esc(d.hours)) + (d.pages ? '<div class="muted">' + esc(d.pages) + ' pages</div>' : '') + '</td><td>' + esc(d.title) + '<div class="muted">' + esc(d.where) + '</div></td><td class="kid">' + esc(d.child) + '</td></tr>';
+      }).join(''), 'days-t') + '</div>';
+    $('plan').innerHTML = h;
   }
 
   // ---------- support files ----------
@@ -260,6 +284,12 @@
       }
       s.fields.forEach(function (f) { out.push('', '--- ' + f.q, textOf(f)); });
     });
+    if (A.plan) {
+      head('Plan');
+      A.plan.phases.forEach(function (p) { out.push('', p.when + (p.spend ? '  [' + p.spend + ']' : ''), '   ' + p.what); });
+      head('Day by day');
+      A.schedule.forEach(function (d) { out.push(d.date + '  ' + (d.travel ? 'travel' : d.hours) + '  ' + d.title + ' (' + d.where + ')' + (d.child ? '  | ' + d.child : '')); });
+    }
     head('Support material descriptions');
     A.support.files.forEach(function (f) { out.push('', f.file, f.description); });
     return out.join('\n') + '\n';
@@ -274,17 +304,17 @@
   // ---------- tabs and events ----------
   function showTab(t) {
     ui.tab = t; store(K_UI, ui);
-    ['form', 'support', 'checks'].forEach(function (k) { $('tab-' + k).hidden = k !== t; });
+    ['form', 'plan', 'support', 'checks'].forEach(function (k) { $('tab-' + k).hidden = k !== t; });
     Array.prototype.forEach.call(document.querySelectorAll('.tab'), function (b) { b.classList.toggle('on', b.getAttribute('data-tab') === t); });
   }
   function show(id) {
     A = D.applications.filter(function (a) { return a.id === id; })[0] || D.applications[0];
     ui.app = A.id; store(K_UI, ui);
-    renderPick(); renderHead(); renderForm(); renderSupport(); renderChecks();
+    renderPick(); renderHead(); renderForm(); renderPlan(); renderSupport(); renderChecks();
   }
   function start() {
     show(ui.app);
-    showTab(/^(form|support|checks)$/.test(ui.tab) ? ui.tab : 'form');
+    showTab(/^(form|plan|support|checks)$/.test(ui.tab) ? ui.tab : 'form');
     var n = $('banner'); n.innerHTML = D.applications.length ? '' : '<div>No applications in progress yet.</div>';
     if (start.wired) return; start.wired = true;
     $('lockBtn').addEventListener('click', lock);
