@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "items": [
     {
       "id": "canada-council-for-the-arts-explore-and-create-artistic-creation",
@@ -108,7 +108,7 @@
       "id": "canada-council-for-the-arts-arts-across-canada-and-abroad-circulation-and-tourin",
       "added": "2026-11-16",
       "added_by": "research",
-      "checked": "2026-11-16",
+      "checked": "2026-11-30",
       "priority": "C",
       "name": "Arts Across Canada and Abroad: Circulation and Touring",
       "funder": "Canada Council for the Arts",
@@ -116,15 +116,15 @@
       "region": "Canada",
       "amount": "Amounts are set in the portal guidelines; none are shown on canadacouncil.ca.",
       "currency": "CAD",
-      "why_fit": "A 2028 screening tour of the finished film along its own route (Toronto, Ottawa, Montreal, Alberta) with Filipino-Canadian and community presenters, with the director travelling to present it, could fit this touring support.",
+      "why_fit": "Could help pay for festival and screening travel in early 2028.",
       "priorities": "Supports the touring and circulation of Canadian artists, exhibitions and works, both nationally and internationally.",
       "eligibility": "Artists, artistic groups and arts organizations from Canada with a validated applicant profile.",
       "watch_out": "You need confirmed invitations from presenters or venues. Whether a screening tour of a feature film qualifies, and the amounts, are only in the portal guidelines, so confirm with the Council. 3 Feb 2027 is the next deadline overall but is too early, because the film won't be finished; use 9 Jun 2027 for screenings from about November 2027, or 6 Oct 2027 for screenings from about March 2028. Results take about 5 months after the deadline. This is release money, not production money.",
-      "deadline": "Deadlines: 3 Feb 2027, 9 Jun 2027 and 6 Oct 2027 (the closing time is shown in the portal). For PURPLE's early-2028 screenings, the 9 Jun 2027 deadline is the realistic one.",
-      "deadline_date": "2027-06-09",
+      "deadline": "Deadlines: 3 Feb 2027, 9 Jun 2027 and 6 Oct 2027 (the closing time is shown in the portal; confirmed on the Council's deadlines page, Nov 2026). For PURPLE's early-2028 screenings, the 9 Jun 2027 deadline is the realistic one.",
+      "deadline_date": "2027-02-03",
       "decision": "Usually within 5 months of the deadline.",
       "reopens": "Three deadlines a year; after 6 Oct 2027 the next ones are expected in early 2028.",
-      "url": "https://canadacouncil.ca/funding/grants/arts-across-canada-and-abroad",
+      "url": "https://canadacouncil.ca/funding/arts-across-canada-and-abroad",
       "apply_url": "https://cca-internal-cac-interne.my.site.com/s/fundingopportunity/119JQ000003Vz5bYAC/6604?language=en_US",
       "how_to_apply": "Through the Canada Council portal with a validated profile. Line up written invitations from presenters (community centres, festivals, cinemas) on the route before the deadline.",
       "phases": [
@@ -133,7 +133,9 @@
       "decision_weeks": 22,
       "evidence": [
         "https://canadacouncil.ca/funding/grants/deadlines"
-      ]
+      ],
+      "updated": "2026-11-30",
+      "updated_by": "weekly"
     },
     {
       "id": "telefilm-canada-talent-to-watch-filmmaker-apply-direct-stream",
@@ -2484,6 +2486,57 @@
       "rolling": true,
       "evidence": [
         "https://www.awesomefoundation.org/en/chapters/toronto"
+      ]
+    },
+    {
+      "id": "canada-media-fund-program-for-black-and-racialized-communities",
+      "added": "2026-11-30",
+      "added_by": "weekly",
+      "checked": "2026-11-30",
+      "priority": "B",
+      "name": "Program for Black and Racialized Communities",
+      "funder": "Canada Media Fund",
+      "type": "Program",
+      "region": "Canada",
+      "why_fit": "The CMF's dedicated production stream for projects from Black and racialized creators; in the 2025-26 round four fiction features were funded. PURPLE is a Filipino-Canadian first feature, but it would need a company and a distributor or broadcaster first.",
+      "priorities": "Supports English- and French-language audiovisual production from production companies owned and controlled by Black people and people of colour.",
+      "eligibility": "Production company owned and controlled by Black or racialized people. Required documents include a budget, cashflow, community engagement plan, narrative positioning statement, recoupment structure and sustainability plan.",
+      "watch_out": "Applicant must be a company, and the CMF normally requires a broadcaster or distributor commitment. PURPLE has neither yet, and its $47k budget is far below typical awards (19 projects shared $10.16M in 2026-27). Next window not published.",
+      "deadline": "The 2026-27 Production (Selective) window ran 19 May to 8 Jun 2026; the 2027-28 dates are not published yet.",
+      "deadline_estimate": "2027-05",
+      "reopens": "Last window 19 May to 8 Jun 2026; the next is expected around May 2027 and is not yet announced.",
+      "url": "https://cmf-fmc.ca/program/program-for-racialized-communities/",
+      "guidelines_url": "https://cmf-fmc.ca/program/program-for-racialized-communities/",
+      "how_to_apply": "Read the guidelines and Appendix A, prepare the required documents, and apply through the CMF portal (PERSONA-ID registration needed).",
+      "phases": [
+        "production"
+      ],
+      "evidence": [
+        "https://cmf-fmc.ca/news/cmf-to-invest-10m-in-19-projects-led-by-black-racialized-creators/"
+      ]
+    },
+    {
+      "id": "reelworld-screen-institute-access-reelworld-wage-subsidy-program",
+      "added": "2026-11-30",
+      "added_by": "weekly",
+      "checked": "2026-11-30",
+      "priority": "C",
+      "name": "Access Reelworld Wage Subsidy Program",
+      "funder": "Reelworld Screen Institute",
+      "type": "Wage subsidy",
+      "region": "Canada",
+      "why_fit": "Funded through the CMF's Changing Narratives Fund, it subsidizes six-month full-time roles for Black, Indigenous and People of Colour mid-career professionals, which could help staff a post or production role.",
+      "eligibility": "Employer-side details (company status, amount) are not stated on the program page.",
+      "watch_out": "Only four subsidies, for six-month full-time mid-level or senior hires, so it suits a company with ongoing work more than a one-off feature; details, amount and dates must be confirmed with Reelworld. Could not be confirmed for the 2027 cycle.",
+      "url": "https://www.reelworld.ca/programs",
+      "contact_email": "contact@reelworld.ca",
+      "contact_source": "https://www.reelworld.ca/programs",
+      "phases": [
+        "production",
+        "post-production"
+      ],
+      "evidence": [
+        "https://www.reelworld.ca/programs"
       ]
     }
   ]
