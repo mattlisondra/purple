@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "items": [
     {
       "id": "canada-council-for-the-arts-explore-and-create-artistic-creation",
@@ -464,7 +464,9 @@
         "https://www.canada.ca/en/employment-social-development/services/funding/canada-summer-jobs/applicant-guide/who-can-apply.html",
         "https://www.canada.ca/en/employment-social-development/services/funding/canada-summer-jobs/applicant-guide/prepare-application.html",
         "https://www.canada.ca/en/employment-social-development/news/2026/10/canada-summer-jobs-2027-application-period-for-employers-open-now-until-december-3-2026.html"
-      ]
+      ],
+      "closed_since": "2026-12-03",
+      "closed_reason": "The deadline passed on 3 Dec 2026."
     },
     {
       "id": "canadian-heritage-multiculturalism-and-anti-racism-program-events-component",
@@ -1367,7 +1369,9 @@
       "opens": "2026-11-21",
       "guidelines_url": "https://lift.ca/programming-home/call-for-proposals-digital-cinema-residency-2027/",
       "updated": "2026-11-23",
-      "updated_by": "weekly"
+      "updated_by": "weekly",
+      "closed_since": "2026-12-03",
+      "closed_reason": "The deadline passed on 3 Dec 2026."
     },
     {
       "id": "charles-street-video-media-art-creation-grant",
