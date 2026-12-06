@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-06",
   "items": [
     {
       "id": "page-international-screenwriting-awards-page-international-screenwriting-awards",
@@ -2239,17 +2239,17 @@
       "id": "wep-productions-with-telefilm-canada-hessenfilm-medien-nordmedia-filminvest-norw",
       "added": "2026-11-18",
       "added_by": "daily",
-      "checked": "2026-11-30",
+      "checked": "2026-12-06",
       "priority": "B",
       "name": "JETS (Junior Entertainment Talent Slate), 10th edition",
       "funder": "WEP Productions with Telefilm Canada, HessenFilm & Medien, nordmedia, Filminvest Norway",
       "type": "Pitch competition",
       "region": "International",
-      "why_fit": "Pitching and networking day for fiction features in development from 1st to 3rd-time feature filmmakers, with producers, sales agents, financiers and distributors. 20 to 24 projects are selected and 6 to 10 are considered for possible funding. Telefilm lists a Canada call.",
+      "why_fit": "Pitching and networking day for fiction features in development from 1st to 3rd-time feature filmmakers, with producers, sales agents, financiers and distributors.",
       "eligibility": "Fiction projects in development; 1st, 2nd and 3rd feature filmmakers. Full criteria are in the Call for Entries PDF.",
-      "watch_out": "Event date and location not stated on Telefilm's page. Check the Call for Entries PDF for criteria and materials. Another search listing gave 7 Dec 2026; Telefilm's page says 15 Dec.",
-      "deadline": "15 Dec 2026 (time not stated on Telefilm's page)",
-      "deadline_date": "2026-12-15",
+      "watch_out": "CMPA now lists the 11th JETS with a 7 Dec 2026 deadline (apply via Telefilm's page); Telefilm's older 10th-edition page says 15 Dec and is dated Feb 2026. Assume 7 Dec and confirm with info@wepfilms.com. Event date and fee not stated.",
+      "deadline": "7 Dec 2026 per the CMPA listing of the 11th JETS (time not stated). Telefilm's page for the 10th edition still shows 15 Dec 2026, so treat 7 Dec as the real date.",
+      "deadline_date": "2026-12-07",
       "url": "https://telefilm.ca/appel-inscription/10th-jets-junior-entertainment-talent-slate",
       "contact_email": "info@wepfilms.com",
       "contact_source": "https://telefilm.ca/appel-inscription/10th-jets-junior-entertainment-talent-slate",
@@ -2260,8 +2260,11 @@
       ],
       "evidence": [
         "https://telefilm.ca/appel-inscription/10th-jets-junior-entertainment-talent-slate",
-        "https://cmpa.ca/calls-for-submission/"
-      ]
+        "https://cmpa.ca/calls-for-submission/",
+        "https://cmpa.ca/calls/11th-jets-junior-entertainment-talent-slate/"
+      ],
+      "updated": "2026-12-06",
+      "updated_by": "daily"
     },
     {
       "id": "calgary-underground-film-festival-calgary-underground-film-festival-cuff-2028-fe",
