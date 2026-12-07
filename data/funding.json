@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-07",
   "items": [
     {
       "id": "canada-council-for-the-arts-explore-and-create-artistic-creation",
       "added": "2026-11-16",
       "added_by": "research",
-      "checked": "2026-11-16",
+      "checked": "2026-12-07",
       "priority": "A",
       "name": "Explore and Create: Artistic Creation",
       "funder": "Canada Council for the Arts",
@@ -17,7 +17,7 @@
       "priorities": "Supports Canadian artists, groups and arts organizations to develop, create and share artistic works at any or all stages of the creative process, from initial idea to public presentation. Explore and Create encourages artists to investigate creative processes and take risks.",
       "eligibility": "Canadian artists (citizens or permanent residents) with a validated applicant profile in the Council's portal, plus artistic groups and arts organizations. For media arts (film, video, moving images) only the director or creator of the work may apply. Producers and production companies cannot apply on a project's behalf.",
       "watch_out": "Media arts requests 'must be for works that are independent of the commercial industries of film, television and video games', and the Council does not fund commercial film projects. Present PURPLE as an independent, artist-driven work, and ask a program officer before combining this grant with Telefilm money or a commercial distributor. Matthew first needs a validated profile (the 'Artist or arts worker' profile; validation takes up to 15 business days). With only an AD credit and no directing credit, he should check the profile's professional-practice criteria before applying. The application must be submitted before the project start date, and results take about 5 months. The $75,000 maximum and the question list could not be read on canadacouncil.ca, because the portal pages only load in a browser; confirm both in the portal's application preview. Grants are taxable income and are reported on a T4A.",
-      "deadline": "Rolling: any time before the start date of your project or activity. Results usually come within 5 months of submitting, so apply by mid-December 2026 to hear back before the May 2027 shoot.",
+      "deadline": "Rolling: any time before the start date of your project or activity (confirmed on the Council's deadlines page, 7 Dec 2026). Results usually come within 5 months of submitting, so apply by mid-December 2026 to hear back before the May 2027 shoot.",
       "decision": "Usually within 5 months of submitting your application.",
       "url": "https://canadacouncil.ca/funding/grants/explore-and-create",
       "apply_url": "https://www.arts-services.ca/s/fundingopportunity/119JQ000003Vz5ZYAS/1006?language=en_US",
@@ -40,7 +40,9 @@
         "https://canadacouncil.ca/funding/updates",
         "https://grantcompass.ca/canada-council-explore-and-create-guide",
         "https://granthub.ca/learn/canada-council-explore-and-create-artistic-creation-how-to-apply"
-      ]
+      ],
+      "updated": "2026-12-07",
+      "updated_by": "weekly"
     },
     {
       "id": "canada-council-for-the-arts-arts-across-canada-and-abroad-micro-grants",
@@ -108,7 +110,7 @@
       "id": "canada-council-for-the-arts-arts-across-canada-and-abroad-circulation-and-tourin",
       "added": "2026-11-16",
       "added_by": "research",
-      "checked": "2026-11-30",
+      "checked": "2026-12-07",
       "priority": "C",
       "name": "Arts Across Canada and Abroad: Circulation and Touring",
       "funder": "Canada Council for the Arts",
@@ -120,7 +122,7 @@
       "priorities": "Supports the touring and circulation of Canadian artists, exhibitions and works, both nationally and internationally.",
       "eligibility": "Artists, artistic groups and arts organizations from Canada with a validated applicant profile.",
       "watch_out": "You need confirmed invitations from presenters or venues. Whether a screening tour of a feature film qualifies, and the amounts, are only in the portal guidelines, so confirm with the Council. 3 Feb 2027 is the next deadline overall but is too early, because the film won't be finished; use 9 Jun 2027 for screenings from about November 2027, or 6 Oct 2027 for screenings from about March 2028. Results take about 5 months after the deadline. This is release money, not production money.",
-      "deadline": "Deadlines: 3 Feb 2027, 9 Jun 2027 and 6 Oct 2027 (the closing time is shown in the portal; confirmed on the Council's deadlines page, Nov 2026). For PURPLE's early-2028 screenings, the 9 Jun 2027 deadline is the realistic one.",
+      "deadline": "3 Feb 2027, 11:59pm ET (then 9 Jun 2027 and 6 Oct 2027; results within 5 months). The portal opens about 2 months before each deadline.",
       "deadline_date": "2027-02-03",
       "decision": "Usually within 5 months of the deadline.",
       "reopens": "Three deadlines a year; after 6 Oct 2027 the next ones are expected in early 2028.",
@@ -134,7 +136,7 @@
       "evidence": [
         "https://canadacouncil.ca/funding/grants/deadlines"
       ],
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "updated_by": "weekly"
     },
     {
@@ -1269,23 +1271,23 @@
       "id": "lift-liaison-of-independent-filmmakers-of-toronto-production-and-post-production",
       "added": "2026-11-16",
       "added_by": "research",
-      "checked": "2026-11-16",
+      "checked": "2026-12-07",
       "priority": "C",
       "name": "Production and Post-Production Support Grant",
       "funder": "LIFT (Liaison of Independent Filmmakers of Toronto)",
       "type": "In-kind",
       "region": "Toronto",
-      "amount": "Past grants: $2,000 in equipment rental credits per filmmaker, for up to eight projects a year ($16,000 in total). The 2023 edition was a $1,000 cash award. Amounts for the next grant are subject to change.",
+      "amount": "Past grants: $2,000 in equipment rental credits per filmmaker, for up to eight projects a year ($16,000 in total). Subject to change when the new call launches.",
       "currency": "CAD",
       "why_fit": "It is open to first-time GTA filmmakers who hold creative control and copyright, as Matthew does, and LIFT credits could cover gear or post suites for PURPLE.",
       "priorities": "Independent, artist-controlled film and moving-image work at any stage. Celluloid-focused projects get priority.",
       "eligibility": "LIFT members in good standing (General members must upgrade to Production if funded). GTA-based Canadian citizens, permanent residents, newcomers or refugees, 18+. The applicant holds creative and editorial control and copyright (producers cannot apply). One project per deadline.",
       "watch_out": "The past rules exclude 'conventional forms of theatrical and television entertainment, such as dramas, movies-of-the-week', so a narrative drama may be judged ineligible unless it is framed as independent, artist-driven work. Ask LIFT first. Post work with no creative element (DCPs, subtitling, format transfers) is excluded. The amount is small.",
-      "deadline": "The next grant is expected to launch in November 2026; its deadline is not yet published. The 2023 call closed 18 Sept 2023, 5:00pm ET.",
-      "deadline_estimate": "2027-01",
+      "deadline": "Early 2027; the exact date is not announced. LIFT's page (updated 25 Nov 2026) says the grant will launch 'in the coming months'.",
+      "deadline_estimate": "2027-02",
       "decision": "In 2023, results came about 6 weeks after the deadline.",
-      "reopens": "LIFT's page, updated 2 Oct 2026, says the next grant launches in November 2026. The 2023 call ran about 8 weeks (published 24 July, closed 18 Sept), so a deadline around January 2027 is likely.",
-      "closed_reason": "Next call not yet launched (LIFT says November 2026).",
+      "reopens": "LIFT's page, updated 25 Nov 2026, says the grant will launch in the coming months with an early 2027 deadline; no opening date. Ask membership@lift.ca to be notified.",
+      "closed_reason": "Next call not yet launched; LIFT says it will launch in the coming months with an early 2027 deadline.",
       "url": "https://lift.ca/support-grants/",
       "contact_email": "membership@lift.ca",
       "contact_source": "https://lift.ca/support-grants/",
@@ -1299,7 +1301,9 @@
       "evidence": [
         "https://lift.ca/?p=10079"
       ],
-      "closed_since": "2026-11-16"
+      "closed_since": "2026-11-16",
+      "updated": "2026-12-07",
+      "updated_by": "weekly"
     },
     {
       "id": "lift-liaison-of-independent-filmmakers-of-toronto-digital-cinema-residency",
@@ -2359,7 +2363,7 @@
       "id": "telefilm-canada-production-program-english-language-window-for-budgets-under-3-5",
       "added": "2026-11-16",
       "added_by": "weekly",
-      "checked": "2026-11-16",
+      "checked": "2026-12-07",
       "priority": "C",
       "name": "Production Program: English-language window for budgets under $3.5M",
       "funder": "Telefilm Canada",
@@ -2367,7 +2371,7 @@
       "region": "Canada",
       "why_fit": "PURPLE's $47,335 budget sits far under the $3.5M line, and this is Telefilm's regular feature-film production window for English-language projects; a Canadian company with PURPLE as its project could use it after Talent to Watch.",
       "watch_out": "Applicants must be Canadian audiovisual production companies with a head office in Canada, so PURPLE needs a corporation first. Only one submission per fiscal year. Decision around mid-June 2027 comes after the May 2027 shoot starts, so it fits post-production or a later phase better. Telefilm's page gave no amounts or a distributor rule; read the Guidelines and Essential Information Guide.",
-      "deadline": "Window opens 26 Jan 2027, 8:00am EST and closes 9 Feb 2027, 11:59pm EST (English, budgets under $3.5M).",
+      "deadline": "Window opens 26 Jan 2027, 8:00am EST and closes 9 Feb 2027, 11:59pm EST (English, budgets under $3.5M). Dates reconfirmed 7 Dec 2026; Telefilm updated the Guidelines and Essential Information Guide on 13 Nov 2026, so read the new versions.",
       "deadline_date": "2027-02-09",
       "opens": "2027-01-26",
       "decision": "About mid-June 2027.",
@@ -2381,7 +2385,9 @@
       ],
       "evidence": [
         "https://telefilm.ca/en/we-finance-and-support/program-deadline"
-      ]
+      ],
+      "updated": "2026-12-07",
+      "updated_by": "weekly"
     },
     {
       "id": "bureau-du-cinema-et-de-la-television-de-montreal-city-of-montreal-filming-permit",
@@ -2542,6 +2548,35 @@
       "evidence": [
         "https://www.reelworld.ca/programs"
       ]
+    },
+    {
+      "id": "chilliwack-independent-film-festival-ciff-new-wave-collective-micro-budget-featu",
+      "added": "2026-12-07",
+      "added_by": "weekly",
+      "checked": "2026-12-07",
+      "priority": "C",
+      "name": "New Wave Collective micro-budget feature grant",
+      "funder": "Chilliwack Independent Film Festival (CIFF)",
+      "type": "Grant",
+      "region": "Canada",
+      "amount": "$10,000 cash per grant (at least two grants in the first edition); a Chilliwack-based track also adds $10,000 of in-kind camera gear",
+      "currency": "CAD",
+      "why_fit": "A cash grant for Canadian first-time and experienced filmmakers making a micro-budget feature, with a first look from distributor Game Theory Films; PURPLE's $47,335 budget is a micro-budget feature.",
+      "eligibility": "Canadian filmmakers; feature script of 60 to 100 pages, logline, synopsis, résumé and top-sheet budget; applicant must complete the application personally.",
+      "watch_out": "The first call closed 23 Aug 2026 and the finished film was due 1 Sept 2027, which does not match PURPLE's January 2028 finish, so PURPLE can only use a later edition, if there is one. Details come from FilmFreeway listings (the page could not be opened here), and the dates look inconsistent: confirm with info@ciff.ca whether a second edition exists. The Chilliwack track is for Chilliwack residents only.",
+      "deadline": "2026 call closed 23 Aug 2026. No later call announced.",
+      "reopens": "Not announced. Check the FilmFreeway page and ask CIFF whether there will be a 2027 edition.",
+      "closed_reason": "The first call closed 23 Aug 2026 and no second edition has been announced.",
+      "url": "https://filmfreeway.com/NewWaveCollective",
+      "phases": [
+        "production",
+        "post-production"
+      ],
+      "amount_max": 10000,
+      "evidence": [
+        "https://filmfreeway.com/festivals/96068"
+      ],
+      "closed_since": "2026-12-07"
     }
   ]
 }
