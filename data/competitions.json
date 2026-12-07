@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "items": [
     {
       "id": "page-international-screenwriting-awards-page-international-screenwriting-awards",
@@ -54,24 +54,24 @@
       "id": "reelworld-reelworld-emerging-20-e20-program-film-stream",
       "added": "2026-11-16",
       "added_by": "research",
-      "checked": "2026-11-30",
+      "checked": "2026-12-07",
       "priority": "B",
       "name": "Reelworld Emerging 20 (E20) Program: Film stream",
       "funder": "Reelworld",
       "type": "Lab",
       "region": "Canada",
       "amount": "No cash; five months of story editing, pitch training and curated industry meetings",
-      "why_fit": "Built for Asian, Black, Indigenous and racialized Canadian writers with a finished feature draft, which is exactly PURPLE's writer-director and script, and it is open right now. Its curated industry meetings can produce the letters of interest that Telefilm, Ontario Creates and broadcasters ask for.",
+      "why_fit": "Re-checked 7 Dec 2026: still open.",
       "priorities": "Develops Indigenous, Black, Asian and racialized Canadian screenwriters through story editing, character and structure work, pitch development and industry access. Ten writers are selected for the Film stream.",
       "eligibility": "Canadian citizen or permanent resident who is Indigenous (First Nations, Métis or Inuit), Black, Asian or a person of colour, with a completed Access Reelworld Profile. Film stream: a completed first draft of a feature script.",
       "watch_out": "No cash prize, so it does not close the gap directly. Sessions run February to May 2027, remote, about 2-3 hours on Tuesdays and Thursdays, which overlaps prep for the May shoot; table reads and Face2Face are in August 2027. The page still labels files '2026E20', so confirm the cohort year with Reelworld.",
-      "deadline": "16 Dec 2026, 2:00pm ET (window opened 11 Nov 2026)",
+      "deadline": "16 Dec 2026, 2:00pm ET (opened 11 Nov 2026)",
       "deadline_date": "2026-12-16",
       "opens": "2026-11-11",
       "url": "https://www.reelworld.ca/reelworld-e20-program",
       "contact_email": "programming@reelworld.ca",
       "contact_source": "https://www.reelworld.ca/reelworld-producer-program",
-      "how_to_apply": "Create or update an Access Reelworld Profile first, then submit the online E20 application with every item below before 2pm ET on 16 December 2026.",
+      "how_to_apply": "Needs a full first draft, a 15-page excerpt, letter of intent (500 words), CV, 50-word bio, one-minute video and headshot; applicants must be BIPOC Canadian citizens or permanent residents with an Access Reelworld Profile.",
       "fee": "No application fee listed on the program page",
       "prize": "One-on-one story editing; craft and pitch training; meetings with working screenwriters; curated industry meetings that can lead to letters of interest; ACTRA table read; E20 Face2Face industry mixer; pass to the Reelworld Film Festival+Summit",
       "festival_dates": "Five months of sessions from February 2027, with Face2Face and table reads in August 2027 (remote program); re-confirmed on the program page 2026-11-17",
@@ -125,25 +125,25 @@
       "evidence": [
         "https://www.reelworld.ca/reelworld-e20-program"
       ],
-      "updated": "2026-11-16",
+      "updated": "2026-12-07",
       "updated_by": "weekly"
     },
     {
       "id": "reelworld-reelworld-producer-program",
       "added": "2026-11-16",
       "added_by": "research",
-      "checked": "2026-11-30",
+      "checked": "2026-12-07",
       "priority": "B",
       "name": "Reelworld Producer Program",
       "funder": "Reelworld",
       "type": "Lab",
       "region": "Canada",
       "amount": "No cash; four-month producer training with broadcaster meetings and a pitch",
-      "why_fit": "If one of PURPLE's producers identifies as Black, Indigenous, Asian or a person of colour, this program trains them to package and pitch a project to broadcasters, and Bell Media's interest could become the broadcaster letter PURPLE does not have yet.",
+      "why_fit": "Re-checked 7 Dec 2026: still open.",
       "priorities": "Builds the business and pitching skills of racialized Canadian producers; each participant develops and pitches a project with the potential to move it into development.",
       "eligibility": "Canadian citizen or permanent resident who is Indigenous, Black, Asian or a person of colour, with prior production experience. For producers, not for writers or directors developing their own creative work. No ready project is needed to apply.",
       "watch_out": "It is for a producer, not for Matthew as writer-director, and needs a reference letter about producing skills. Sessions run March to June 2027 (remote, part-time, 2-3 hours a week), during prep and the first shoot block. No cash. The deadline year is inferred from the 10 Nov 2026 opening date on the page.",
-      "deadline": "18 Dec 2026, 2:00pm ET (opened 10 Nov 2026)",
+      "deadline": "18 Dec 2026, 2:00pm ET (opened 10 Nov 2026); sessions March to June 2027, remote, 2 to 3 hours a week",
       "deadline_date": "2026-12-18",
       "opens": "2026-11-10",
       "url": "https://www.reelworld.ca/reelworld-producer-program",
@@ -200,7 +200,9 @@
       ],
       "evidence": [
         "https://www.reelworld.ca/reelworld-producer-program"
-      ]
+      ],
+      "updated": "2026-12-07",
+      "updated_by": "weekly"
     },
     {
       "id": "final-draft-final-draft-big-break-screenwriting-contest-2027",
@@ -2239,15 +2241,15 @@
       "id": "wep-productions-with-telefilm-canada-hessenfilm-medien-nordmedia-filminvest-norw",
       "added": "2026-11-18",
       "added_by": "daily",
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "priority": "B",
       "name": "JETS (Junior Entertainment Talent Slate), 10th edition",
       "funder": "WEP Productions with Telefilm Canada, HessenFilm & Medien, nordmedia, Filminvest Norway",
-      "type": "Pitch competition",
+      "type": "Market",
       "region": "International",
-      "why_fit": "Pitching and networking day for fiction features in development from 1st to 3rd-time feature filmmakers, with producers, sales agents, financiers and distributors.",
+      "why_fit": "Re-checked 7 Dec 2026: deadline still unclear, flagged below.",
       "eligibility": "Fiction projects in development; 1st, 2nd and 3rd feature filmmakers. Full criteria are in the Call for Entries PDF.",
-      "watch_out": "CMPA now lists the 11th JETS with a 7 Dec 2026 deadline (apply via Telefilm's page); Telefilm's older 10th-edition page says 15 Dec and is dated Feb 2026. Assume 7 Dec and confirm with info@wepfilms.com. Event date and fee not stated.",
+      "watch_out": "Re-checked 7 Dec 2026: Telefilm's page now reads 'December 15th 2026' (by email to info@wepfilms.com, subject 'JETS 2026 + name + Canada'), but the page also still carries older dates, and an earlier check found 7 Dec 2026 on a CMPA listing. Treat 7 Dec as the safe date and email info@wepfilms.com today to confirm 15 Dec. Open to 1st to 3rd feature fiction projects in development; 20 to 24 projects are chosen and 6 to 10 may be considered for funding.",
       "deadline": "7 Dec 2026 per the CMPA listing of the 11th JETS (time not stated). Telefilm's page for the 10th edition still shows 15 Dec 2026, so treat 7 Dec as the real date.",
       "deadline_date": "2026-12-07",
       "url": "https://telefilm.ca/appel-inscription/10th-jets-junior-entertainment-talent-slate",
@@ -2263,8 +2265,8 @@
         "https://cmpa.ca/calls-for-submission/",
         "https://cmpa.ca/calls/11th-jets-junior-entertainment-talent-slate/"
       ],
-      "updated": "2026-12-06",
-      "updated_by": "daily"
+      "updated": "2026-12-07",
+      "updated_by": "weekly"
     },
     {
       "id": "calgary-underground-film-festival-calgary-underground-film-festival-cuff-2028-fe",
@@ -2622,6 +2624,101 @@
         "https://www.sundance.org/blogs/twelve-aapi-filmmakers-to-watch-taaf-and-sundance-institute-announce-new-fellowship-and-scholarship-cohort/"
       ],
       "closed_since": "2026-11-30"
+    },
+    {
+      "id": "puregold-cinepanalo-film-festival-philippines-puregold-cinepanalo-film-festival",
+      "added": "2026-12-07",
+      "added_by": "weekly",
+      "checked": "2026-12-07",
+      "priority": "C",
+      "name": "Puregold CinePanalo Film Festival 2027: full-length production grants",
+      "funder": "Puregold CinePanalo Film Festival (Philippines)",
+      "type": "Pitch competition",
+      "region": "Philippines",
+      "amount": "₱5 million production grant for each of 7 full-length feature projects (about C$120,000)",
+      "currency": "PHP",
+      "why_fit": "A large Filipino feature production grant with a theatrical premiere in Manila, and PURPLE is a Filipino story that shoots its last block in the Philippines. The deadline is 20 Dec 2026, so an application is only worth it if the festival accepts diaspora directors and a 2028 delivery.",
+      "eligibility": "Directors and producers pitching a full-length Filipino-themed feature; the 2027 theme is 'kakaiba' (different, distinct, unconventional). For the 2026 cycle: professional or amateur filmmakers aged 18 and up, features of at least 90 minutes, application in Filipino or English with a logline and synopsis. Whether Filipino-Canadian or foreign-based directors qualify in 2027 is not stated in the sources found.",
+      "watch_out": "Not confirmed for PURPLE: the sources found (news coverage of the 2027 call dated 4 Dec 2026) do not say if non-resident directors can apply. Selected films premiere at the 2027 festival, but PURPLE shoots until September 2027 and finishes in February 2028, so the timing probably does not fit; PURPLE's runtime (65 to 75 minutes) is also under the 90-minute minimum used in 2026. Treat as a long shot and ask the festival before spending time. The festival's own application page could not be reached; the link below is the news report of the call. For a January 2028 public screening: grant films premiere at the festival itself, so an earlier screening would likely not be allowed.",
+      "deadline": "20 Dec 2026, 11:59pm (Philippine time) by online form",
+      "deadline_date": "2026-12-20",
+      "decision": "Selection committee picks the final seven; the 2026 cycle shortlisted in early October after a mid-September deadline.",
+      "url": "https://tribune.net.ph/2026/12/04/got-a-kakaiba-movie-idea-cinepanalo-has-p5m-for-it",
+      "how_to_apply": "Submit the online application form linked from the festival's announcement before 11:59pm on 20 Dec 2026; the form needs a logline and synopsis (Filipino or English). Email or message the festival first to ask whether Filipino-Canadian directors qualify.",
+      "fee": "None mentioned",
+      "prize": "₱5 million production grant per project (7 projects) and a theatrical premiere at the 2027 Puregold CinePanalo Film Festival",
+      "festival_dates": "2027 edition, dates not yet published",
+      "premiere": "Funded films premiere at the festival.",
+      "notification": "Not published",
+      "phases": [
+        "production"
+      ],
+      "amount_max": 5000000,
+      "evidence": [
+        "https://tribune.net.ph/2026/12/04/got-a-kakaiba-movie-idea-cinepanalo-has-p5m-for-it",
+        "https://insiderph.com/puregold-cinepanalo-sets-the-stage-for-kakaiba-filipino-cinema",
+        "https://mb.com.ph/2025/10/03/puregold-cinepanalo-2026-shortlists-33-out-of-203-full-length-entries"
+      ]
+    },
+    {
+      "id": "montreal-asian-international-film-festival-montreal-asian-international-film-fes",
+      "added": "2026-12-07",
+      "added_by": "weekly",
+      "checked": "2026-12-07",
+      "priority": "B",
+      "name": "Montreal Asian International Film Festival (MAiFF) 2028: Dancheong competition",
+      "funder": "Montreal Asian International Film Festival",
+      "type": "Festival",
+      "region": "Quebec",
+      "amount": "Festival with a competition for first or second features",
+      "currency": "CAD",
+      "why_fit": "MAiFF's Dancheong competition takes a director's first or second feature and centres Asian perspectives, which suits PURPLE as a Filipino-Canadian first feature, and the festival is in Montreal where part of PURPLE is set.",
+      "eligibility": "Independent films produced after 1 Jan 2023 (2027 rules), features over 60 minutes, director's first or second feature for the Dancheong competition, one film per director, English subtitles for other languages, films already distributed or streamed online are not accepted.",
+      "watch_out": "The 2027 call (deadline 28 Feb 2027, festival 27 May to 12 Jun 2027) is for a film PURPLE will not have finished. The next call (2028 edition) would likely close about end of February 2028, the same month post-production ends, so PURPLE needs a locked cut by then or targets 2029. The 2027 edition had a yearly theme ('Tangibility: Soil, Body, Stories'); check the 2028 theme. 2027 fees were in an image on the call page and could not be read; they are paid via FilmFreeway. Premiere rule in 2027: at least a Quebec premiere, so a January 2028 Toronto screening should not block entry, but confirm in the 2028 rules.",
+      "deadline": "2027 edition: 28 Feb 2027. The 2028 call is not published yet.",
+      "deadline_estimate": "2028-02",
+      "reopens": "The 2027 call (published October 2026) closes 28 Feb 2027; the 2028 call is expected around October 2027.",
+      "url": "https://filmfreeway.com/MontrealAsianInternationalFilmFestival",
+      "fee": "2027 fees on FilmFreeway (not readable in the call text)",
+      "prize": "Dancheong competition awards (amounts not stated)",
+      "festival_dates": "2027 edition 27 May to 12 Jun 2027, Montreal; the 2028 dates are not published yet",
+      "premiere": "At least Quebec premiere (2027 rules)",
+      "notification": "30 Mar 2027 for the 2027 edition",
+      "phases": [
+        "distribution"
+      ],
+      "evidence": [
+        "https://asianfilmfestivals.com/2026/10/09/montreal-asian-international-film-festival-call-for-entry-2027/"
+      ]
+    },
+    {
+      "id": "diwa-filipino-film-festival-seattle-diwa-filipino-film-festival-of-seattle",
+      "added": "2026-12-07",
+      "added_by": "weekly",
+      "checked": "2026-12-07",
+      "priority": "C",
+      "name": "Diwa Filipino Film Festival of Seattle",
+      "funder": "Diwa Filipino Film Festival (Seattle)",
+      "type": "Festival",
+      "region": "USA",
+      "amount": "Community Filipino film festival; no prize published",
+      "currency": "USD",
+      "why_fit": "One of the few festivals dedicated to Filipino and Filipino-diaspora film in North America, so an early audience for a Filipino-Canadian story; free admission and a community focus.",
+      "eligibility": "Not published in the sources found (Filipino and diaspora films, shorts and features have been shown).",
+      "watch_out": "No 2027 call, fee, deadline or feature rules found: the FilmFreeway page shows entries closed and the festival site has no submission details. The 2026 edition ran 6 to 7 Jun 2026 (Seattle Center) with a second event on 3 to 4 Oct 2026 (Wing Luke Museum). A small festival, so a screening there should not harm the premiere of a January 2028 film, but confirm. Contact is a listed festival email, not verified as published by the organizer.",
+      "reopens": "Next call not published; ask the festival or watch its FilmFreeway page in spring 2027.",
+      "closed_reason": "No open call; the FilmFreeway entry period is closed.",
+      "url": "https://www.festalpagdiriwang.com/diwa",
+      "apply_url": "https://filmfreeway.com/DiwaFilmFestival",
+      "festival_dates": "2026 edition: 6 to 7 Jun and 3 to 4 Oct 2026; 2027 not published",
+      "phases": [
+        "distribution"
+      ],
+      "evidence": [
+        "https://filmfreeway.com/DiwaFilmFestival",
+        "https://nwasianweekly.com/2026/06/diwa-festival-connects-filipinos-the-wide-world-over/"
+      ],
+      "closed_since": "2026-12-07"
     }
   ]
 }
