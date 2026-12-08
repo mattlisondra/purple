@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "items": [
     {
       "id": "page-international-screenwriting-awards-page-international-screenwriting-awards",
@@ -2266,7 +2266,9 @@
         "https://cmpa.ca/calls/11th-jets-junior-entertainment-talent-slate/"
       ],
       "updated": "2026-12-07",
-      "updated_by": "weekly"
+      "updated_by": "weekly",
+      "closed_since": "2026-12-07",
+      "closed_reason": "The deadline passed on 7 Dec 2026."
     },
     {
       "id": "calgary-underground-film-festival-calgary-underground-film-festival-cuff-2028-fe",
