@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "items": [
     {
       "id": "page-international-screenwriting-awards-page-international-screenwriting-awards",
@@ -2721,6 +2721,62 @@
         "https://nwasianweekly.com/2026/06/diwa-festival-connects-filipinos-the-wide-world-over/"
       ],
       "closed_since": "2026-12-07"
+    },
+    {
+      "id": "telefilm-canada-wep-productions-jets-junior-entertainment-talent-slate-10th-edit",
+      "added": "2026-12-09",
+      "added_by": "daily",
+      "checked": "2026-12-09",
+      "priority": "B",
+      "name": "JETS: Junior Entertainment Talent Slate (10th edition)",
+      "funder": "Telefilm Canada / WEP Productions",
+      "type": "Market",
+      "region": "Canada",
+      "why_fit": "Pitching and networking day for fiction features in development by 1st to 3rd feature filmmakers, with international producers, sales agents and financiers. PURPLE is a first fiction feature.",
+      "eligibility": "Producers or directors with a fiction feature in development; 1st, 2nd or 3rd feature filmmakers.",
+      "watch_out": "Telefilm page lists 15 Dec 2026 but the CMPA listing says 7 Dec 2026, so confirm in the official Call for Entries now. Submission is by email. Goal is coproduction, so a producer with coproduction interest helps.",
+      "deadline": "15 Dec 2026 per Telefilm (CMPA lists 7 Dec 2026; confirm)",
+      "deadline_date": "2026-12-15",
+      "url": "https://telefilm.ca/appel-inscription/10th-jets-junior-entertainment-talent-slate",
+      "contact_email": "info@wepfilms.com",
+      "contact_source": "https://telefilm.ca/appel-inscription/10th-jets-junior-entertainment-talent-slate",
+      "how_to_apply": "Email info@wepfilms.com with subject 'JETS 2026 + name of submitting person + Canada' and the supporting materials.",
+      "fee": "None listed",
+      "prize": "20 to 24 projects selected; 6 to 10 considered for possible funding afterwards",
+      "phases": [
+        "development"
+      ],
+      "evidence": [
+        "https://telefilm.ca/appel-inscription/10th-jets-junior-entertainment-talent-slate",
+        "https://cmpa.ca/calls-for-submission/"
+      ]
+    },
+    {
+      "id": "foundation-for-asian-american-independent-media-faaim-asian-american-showcase-20",
+      "added": "2026-12-09",
+      "added_by": "daily",
+      "checked": "2026-12-09",
+      "priority": "C",
+      "name": "Asian American Showcase 2027 (Chicago)",
+      "funder": "Foundation for Asian American Independent Media (FAAIM)",
+      "type": "Festival",
+      "region": "USA",
+      "why_fit": "Accepts narrative features by or about the Asian American or Asian Canadian experience; a possible 2028 festival route is limited by timing since PURPLE is not finished until early 2028.",
+      "eligibility": "Features over 45 minutes by AAPI or Asian Canadian filmmakers, or about that experience; English subtitles; no prior cinema or streaming release.",
+      "watch_out": "Finished films only. The 2027 call closes before PURPLE is shot; use as a model for the 2028 edition.",
+      "deadline": "7 Mar 2027 (notification 4 Apr 2027)",
+      "deadline_date": "2027-03-07",
+      "url": "https://asianfilmfestivals.com/2026/12/06/asian-american-showcase-call-for-entry-2027/",
+      "apply_url": "https://filmfreeway.com/FAAIM",
+      "fee": "US$25 narrative feature",
+      "festival_dates": "21 to 27 May 2027, Chicago",
+      "notification": "4 Apr 2027",
+      "phases": [
+        "distribution"
+      ],
+      "evidence": [
+        "https://asianfilmfestivals.com/2026/12/06/asian-american-showcase-call-for-entry-2027/"
+      ]
     }
   ]
 }
