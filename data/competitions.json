@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-14",
   "items": [
     {
       "id": "page-international-screenwriting-awards-page-international-screenwriting-awards",
@@ -54,18 +54,18 @@
       "id": "reelworld-reelworld-emerging-20-e20-program-film-stream",
       "added": "2026-11-16",
       "added_by": "research",
-      "checked": "2026-12-07",
+      "checked": "2026-12-14",
       "priority": "B",
       "name": "Reelworld Emerging 20 (E20) Program: Film stream",
       "funder": "Reelworld",
       "type": "Lab",
       "region": "Canada",
       "amount": "No cash; five months of story editing, pitch training and curated industry meetings",
-      "why_fit": "Re-checked 7 Dec 2026: still open.",
+      "why_fit": "Emerging-creator program for racialized Canadian filmmakers; rechecked 14 Dec 2026.",
       "priorities": "Develops Indigenous, Black, Asian and racialized Canadian screenwriters through story editing, character and structure work, pitch development and industry access. Ten writers are selected for the Film stream.",
       "eligibility": "Canadian citizen or permanent resident who is Indigenous (First Nations, Métis or Inuit), Black, Asian or a person of colour, with a completed Access Reelworld Profile. Film stream: a completed first draft of a feature script.",
-      "watch_out": "No cash prize, so it does not close the gap directly. Sessions run February to May 2027, remote, about 2-3 hours on Tuesdays and Thursdays, which overlaps prep for the May shoot; table reads and Face2Face are in August 2027. The page still labels files '2026E20', so confirm the cohort year with Reelworld.",
-      "deadline": "16 Dec 2026, 2:00pm ET (opened 11 Nov 2026)",
+      "watch_out": "The program page now shows an 'Applications Closed' banner while its FAQ still gives the close as 16 Dec at 2 PM ET; treat as possibly closed already and email Reelworld before relying on it.",
+      "deadline": "16 Dec 2026, 2:00pm ET per the program FAQ (page header says 'Applications Closed'; confirm)",
       "deadline_date": "2026-12-16",
       "opens": "2026-11-11",
       "url": "https://www.reelworld.ca/reelworld-e20-program",
@@ -125,25 +125,25 @@
       "evidence": [
         "https://www.reelworld.ca/reelworld-e20-program"
       ],
-      "updated": "2026-12-07",
+      "updated": "2026-12-14",
       "updated_by": "weekly"
     },
     {
       "id": "reelworld-reelworld-producer-program",
       "added": "2026-11-16",
       "added_by": "research",
-      "checked": "2026-12-07",
+      "checked": "2026-12-14",
       "priority": "B",
       "name": "Reelworld Producer Program",
       "funder": "Reelworld",
       "type": "Lab",
       "region": "Canada",
       "amount": "No cash; four-month producer training with broadcaster meetings and a pitch",
-      "why_fit": "Re-checked 7 Dec 2026: still open.",
+      "why_fit": "Producer program for racialized Canadians; deadline reconfirmed 14 Dec 2026.",
       "priorities": "Builds the business and pitching skills of racialized Canadian producers; each participant develops and pitches a project with the potential to move it into development.",
       "eligibility": "Canadian citizen or permanent resident who is Indigenous, Black, Asian or a person of colour, with prior production experience. For producers, not for writers or directors developing their own creative work. No ready project is needed to apply.",
       "watch_out": "It is for a producer, not for Matthew as writer-director, and needs a reference letter about producing skills. Sessions run March to June 2027 (remote, part-time, 2-3 hours a week), during prep and the first shoot block. No cash. The deadline year is inferred from the 10 Nov 2026 opening date on the page.",
-      "deadline": "18 Dec 2026, 2:00pm ET (opened 10 Nov 2026); sessions March to June 2027, remote, 2 to 3 hours a week",
+      "deadline": "18 Dec 2026, 2:00pm ET (reconfirmed on the program page 14 Dec 2026)",
       "deadline_date": "2026-12-18",
       "opens": "2026-11-10",
       "url": "https://www.reelworld.ca/reelworld-producer-program",
@@ -201,7 +201,7 @@
       "evidence": [
         "https://www.reelworld.ca/reelworld-producer-program"
       ],
-      "updated": "2026-12-07",
+      "updated": "2026-12-14",
       "updated_by": "weekly"
     },
     {
@@ -2726,16 +2726,16 @@
       "id": "telefilm-canada-wep-productions-jets-junior-entertainment-talent-slate-10th-edit",
       "added": "2026-12-09",
       "added_by": "daily",
-      "checked": "2026-12-09",
+      "checked": "2026-12-14",
       "priority": "B",
       "name": "JETS: Junior Entertainment Talent Slate (10th edition)",
       "funder": "Telefilm Canada / WEP Productions",
       "type": "Market",
-      "region": "Canada",
-      "why_fit": "Pitching and networking day for fiction features in development by 1st to 3rd feature filmmakers, with international producers, sales agents and financiers. PURPLE is a first fiction feature.",
+      "region": "International",
+      "why_fit": "Co-production pitch day for 1st to 3rd feature filmmakers; Telefilm page reconfirmed 14 Dec 2026.",
       "eligibility": "Producers or directors with a fiction feature in development; 1st, 2nd or 3rd feature filmmakers.",
       "watch_out": "Telefilm page lists 15 Dec 2026 but the CMPA listing says 7 Dec 2026, so confirm in the official Call for Entries now. Submission is by email. Goal is coproduction, so a producer with coproduction interest helps.",
-      "deadline": "15 Dec 2026 per Telefilm (CMPA lists 7 Dec 2026; confirm)",
+      "deadline": "15 Dec 2026 per Telefilm's page (no time given; the CMPA listing says 7 Dec). Apply by email to info@wepfilms.com with subject 'JETS 2026 + name + Canada'. Email WEP to confirm the real close.",
       "deadline_date": "2026-12-15",
       "url": "https://telefilm.ca/appel-inscription/10th-jets-junior-entertainment-talent-slate",
       "contact_email": "info@wepfilms.com",
@@ -2749,7 +2749,9 @@
       "evidence": [
         "https://telefilm.ca/appel-inscription/10th-jets-junior-entertainment-talent-slate",
         "https://cmpa.ca/calls-for-submission/"
-      ]
+      ],
+      "updated": "2026-12-14",
+      "updated_by": "weekly"
     },
     {
       "id": "foundation-for-asian-american-independent-media-faaim-asian-american-showcase-20",
@@ -2776,6 +2778,96 @@
       ],
       "evidence": [
         "https://asianfilmfestivals.com/2026/12/06/asian-american-showcase-call-for-entry-2027/"
+      ]
+    },
+    {
+      "id": "asian-film-festival-of-dallas-asian-film-festival-of-dallas-affd-2028",
+      "added": "2026-12-14",
+      "added_by": "weekly",
+      "checked": "2026-12-14",
+      "priority": "C",
+      "name": "Asian Film Festival of Dallas (AFFD) 2028",
+      "funder": "Asian Film Festival of Dallas",
+      "type": "Festival",
+      "region": "USA",
+      "amount": "Festival screening and awards (not listed)",
+      "why_fit": "Accepts features by Asian international and Asian American filmmakers or about Asian issues, with no premiere status required; PURPLE's Filipino-Canadian story qualifies.",
+      "eligibility": "Feature, short or video productions from Asian American or Asian international filmmakers, or films about Asian issues; any country, genre or theme; English subtitles; DCP exhibition.",
+      "watch_out": "Small US festival with no travel support listed. Only the 2027 call is published (deadline 15 Apr 2027, before PURPLE is finished); the 2028 call is estimated from that pattern and fees sit in an image on the call page (check FilmFreeway). No premiere rule, so the January 2028 screening does not affect eligibility; a July/August 2028 Dallas screening would only matter if PURPLE is still chasing a TIFF 2028 world premiere.",
+      "deadline": "2027 edition: films accepted until 15 Apr 2027. The 2028 call is not published.",
+      "deadline_estimate": "2028-04",
+      "reopens": "2027 call closes 15 Apr 2027; expect the 2028 call to close around April 2028 and to open in autumn 2027.",
+      "url": "https://filmfreeway.com/affd",
+      "apply_url": "https://filmfreeway.com/affd",
+      "fee": "Not readable on the call page (see FilmFreeway)",
+      "festival_dates": "2027 edition: 29 Jul to 1 Aug 2027, Dallas; late July/August 2028 expected",
+      "premiere": "No premiere status required.",
+      "notification": "2027 edition: 1 Jul 2027",
+      "phases": [
+        "distribution"
+      ],
+      "evidence": [
+        "https://asianfilmfestivals.com/2026/12/06/asian-film-festival-of-dallas-call-for-entry-2027/"
+      ]
+    },
+    {
+      "id": "austin-asian-american-film-festival-austin-asian-american-film-festival-aaaff-20",
+      "added": "2026-12-14",
+      "added_by": "weekly",
+      "checked": "2026-12-14",
+      "priority": "C",
+      "name": "Austin Asian American Film Festival (AAAFF) 2028",
+      "funder": "Austin Asian American Film Festival",
+      "type": "Festival",
+      "region": "USA",
+      "amount": "Festival screening (no awards listed)",
+      "why_fit": "Features over 60 minutes written, directed or produced by Asian or Asian American filmmakers, made inside or outside the US; PURPLE's director and Filipino-diaspora story fit.",
+      "eligibility": "Features (over 60 minutes) in fiction, documentary, experimental or animation, by Asian or Asian American filmmakers, produced in the festival's year or the year before; English subtitles; FilmFreeway only.",
+      "watch_out": "Small US festival, no travel support listed. The film must be produced in the two most recent years (2027 and 2028 would qualify for a 2028 edition). Only the 2027 call is published (closes 19 Mar 2027, before PURPLE exists as a finished film); the 2028 call is estimated. Premiere rules and fees were not readable in the call text; confirm on FilmFreeway. A January 2028 screening is not an issue unless the rules add a premiere clause.",
+      "deadline": "2027 edition: films accepted until 19 Mar 2027. The 2028 call is not published.",
+      "deadline_estimate": "2028-03",
+      "reopens": "2027 call closes 19 Mar 2027; expect a similar spring 2028 close.",
+      "url": "https://filmfreeway.com/aaaff",
+      "apply_url": "https://filmfreeway.com/aaaff",
+      "fee": "Not readable on the call page (see FilmFreeway)",
+      "festival_dates": "2027 edition: 23 to 27 Jun 2027, Austin; late June 2028 expected",
+      "premiere": "No premiere rule found in the call text; check FilmFreeway rules.",
+      "notification": "2027 edition: 7 May 2027",
+      "phases": [
+        "distribution"
+      ],
+      "evidence": [
+        "https://asianfilmfestivals.com/2026/12/06/austin-asian-american-film-festival-call-for-entry-2027/"
+      ]
+    },
+    {
+      "id": "canadian-film-fest-canadian-film-fest-toronto-feature-submissions",
+      "added": "2026-12-14",
+      "added_by": "weekly",
+      "checked": "2026-12-14",
+      "priority": "B",
+      "name": "Canadian Film Fest (Toronto): feature submissions",
+      "funder": "Canadian Film Fest",
+      "type": "Festival",
+      "region": "Toronto",
+      "amount": "Festival screening and awards (not confirmed)",
+      "why_fit": "A Toronto festival devoted only to Canadian films that waives its Toronto-premiere requirement for BIPOC directors and producers, so a Filipino-Canadian director can screen there even after a January 2028 Toronto screening.",
+      "eligibility": "Canadian directors; films produced within the last two years and not available online; Toronto premiere normally required, waived for BIPOC filmmakers (per the FilmFreeway listing).",
+      "watch_out": "2028 dates, fees and feature rules were not visible: the FilmFreeway page blocked automated reading and only a search summary was available, so confirm on FilmFreeway and contact the festival before submitting. The listing says any prior Toronto screening, even private cast and crew ones, can disqualify a film unless the BIPOC waiver applies; ask the festival to confirm in writing that the January 2028 screening is covered. A spring or summer 2028 run would compete with a TIFF 2028 world-premiere plan.",
+      "deadline": "Not published for the 2028 edition.",
+      "deadline_estimate": "2028-03",
+      "reopens": "Call dates for 2027 and 2028 not confirmed in this run; check FilmFreeway in autumn 2027.",
+      "url": "https://filmfreeway.com/CanadianFilmFestToronto",
+      "apply_url": "https://filmfreeway.com/CanadianFilmFestToronto",
+      "fee": "Not confirmed",
+      "festival_dates": "Not confirmed",
+      "premiere": "Toronto premiere normally required; waived for BIPOC filmmakers (directors and producers); films produced within the last two years.",
+      "notification": "Not confirmed",
+      "phases": [
+        "distribution"
+      ],
+      "evidence": [
+        "https://filmfreeway.com/CanadianFilmFestToronto"
       ]
     }
   ]
