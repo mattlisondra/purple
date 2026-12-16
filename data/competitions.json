@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-16",
   "items": [
     {
       "id": "page-international-screenwriting-awards-page-international-screenwriting-awards",
@@ -2751,7 +2751,9 @@
         "https://cmpa.ca/calls-for-submission/"
       ],
       "updated": "2026-12-14",
-      "updated_by": "weekly"
+      "updated_by": "weekly",
+      "closed_since": "2026-12-15",
+      "closed_reason": "The deadline passed on 15 Dec 2026."
     },
     {
       "id": "foundation-for-asian-american-independent-media-faaim-asian-american-showcase-20",
