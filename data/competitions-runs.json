@@ -480,6 +480,17 @@
       "closed": [],
       "reopened": [],
       "note": "Nothing new today. Deadlines reconfirmed: Reelworld E20 (16 Dec, today), Reelworld Producer Program (18 Dec), Puregold CinePanalo full-length grants (20 Dec, 11:59pm)."
+    },
+    {
+      "at": "2026-12-17T13:34:24Z",
+      "by": "daily",
+      "added": [],
+      "updated": [],
+      "closed": [
+        "reelworld-reelworld-emerging-20-e20-program-film-stream"
+      ],
+      "reopened": [],
+      "note": "Closed the expired Reelworld E20 deadline (16 Dec). Reelworld Producer Program closes 18 Dec; Puregold CinePanalo grants close 20 Dec."
     }
   ]
 }

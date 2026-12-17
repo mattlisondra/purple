@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "items": [
     {
       "id": "page-international-screenwriting-awards-page-international-screenwriting-awards",
@@ -126,7 +126,9 @@
         "https://www.reelworld.ca/reelworld-e20-program"
       ],
       "updated": "2026-12-14",
-      "updated_by": "weekly"
+      "updated_by": "weekly",
+      "closed_since": "2026-12-16",
+      "closed_reason": "The deadline passed on 16 Dec 2026."
     },
     {
       "id": "reelworld-reelworld-producer-program",
