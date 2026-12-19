@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-19",
   "items": [
     {
       "id": "page-international-screenwriting-awards-page-international-screenwriting-awards",
@@ -204,7 +204,9 @@
         "https://www.reelworld.ca/reelworld-producer-program"
       ],
       "updated": "2026-12-14",
-      "updated_by": "weekly"
+      "updated_by": "weekly",
+      "closed_since": "2026-12-18",
+      "closed_reason": "The deadline passed on 18 Dec 2026."
     },
     {
       "id": "final-draft-final-draft-big-break-screenwriting-contest-2027",
