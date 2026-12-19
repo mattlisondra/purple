@@ -2635,7 +2635,7 @@
       "id": "puregold-cinepanalo-film-festival-philippines-puregold-cinepanalo-film-festival",
       "added": "2026-12-07",
       "added_by": "weekly",
-      "checked": "2026-12-07",
+      "checked": "2026-12-19",
       "priority": "C",
       "name": "Puregold CinePanalo Film Festival 2027: full-length production grants",
       "funder": "Puregold CinePanalo Film Festival (Philippines)",
@@ -2645,7 +2645,7 @@
       "currency": "PHP",
       "why_fit": "A large Filipino feature production grant with a theatrical premiere in Manila, and PURPLE is a Filipino story that shoots its last block in the Philippines. The deadline is 20 Dec 2026, so an application is only worth it if the festival accepts diaspora directors and a 2028 delivery.",
       "eligibility": "Directors and producers pitching a full-length Filipino-themed feature; the 2027 theme is 'kakaiba' (different, distinct, unconventional). For the 2026 cycle: professional or amateur filmmakers aged 18 and up, features of at least 90 minutes, application in Filipino or English with a logline and synopsis. Whether Filipino-Canadian or foreign-based directors qualify in 2027 is not stated in the sources found.",
-      "watch_out": "Not confirmed for PURPLE: the sources found (news coverage of the 2027 call dated 4 Dec 2026) do not say if non-resident directors can apply. Selected films premiere at the 2027 festival, but PURPLE shoots until September 2027 and finishes in February 2028, so the timing probably does not fit; PURPLE's runtime (65 to 75 minutes) is also under the 90-minute minimum used in 2026. Treat as a long shot and ask the festival before spending time. The festival's own application page could not be reached; the link below is the news report of the call. For a January 2028 public screening: grant films premiere at the festival itself, so an earlier screening would likely not be allowed.",
+      "watch_out": "Late-call coverage (Manila Bulletin, 17 Dec 2026) says applicants must be Filipino filmmakers based in the Philippines and at least 18; each may submit up to two projects. PURPLE's director is in Toronto, so this very probably rules it out. Deadline 20 Dec 2026, 11:59pm Philippine time. Selected films premiere at the 2027 festival, which does not fit PURPLE's schedule (shoot to Sept 2027, post to Feb 2028), and PURPLE's runtime (65 to 75 minutes) is under the 90-minute minimum used in 2026.",
       "deadline": "20 Dec 2026, 11:59pm (Philippine time) by online form",
       "deadline_date": "2026-12-20",
       "decision": "Selection committee picks the final seven; the 2026 cycle shortlisted in early October after a mid-September deadline.",
@@ -2663,8 +2663,12 @@
       "evidence": [
         "https://tribune.net.ph/2026/12/04/got-a-kakaiba-movie-idea-cinepanalo-has-p5m-for-it",
         "https://insiderph.com/puregold-cinepanalo-sets-the-stage-for-kakaiba-filipino-cinema",
-        "https://mb.com.ph/2025/10/03/puregold-cinepanalo-2026-shortlists-33-out-of-203-full-length-entries"
-      ]
+        "https://mb.com.ph/2025/10/03/puregold-cinepanalo-2026-shortlists-33-out-of-203-full-length-entries",
+        "https://mb.com.ph/2026/12/17/3-days-left-for-aspiring-filipino-filmmakers-to-submit-film-projects",
+        "https://tribune.net.ph/2026/12/17/cinepanalo-last-call-for-p5-m-script-submissions"
+      ],
+      "updated": "2026-12-19",
+      "updated_by": "daily"
     },
     {
       "id": "montreal-asian-international-film-festival-montreal-asian-international-film-fes",
