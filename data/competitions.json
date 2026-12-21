@@ -2881,6 +2881,100 @@
       "evidence": [
         "https://filmfreeway.com/CanadianFilmFestToronto"
       ]
+    },
+    {
+      "id": "festival-de-cannes-la-residence-of-the-festival-de-cannes-cinema-de-demain",
+      "added": "2026-12-21",
+      "added_by": "weekly",
+      "checked": "2026-12-21",
+      "priority": "C",
+      "name": "La Résidence of the Festival de Cannes (Cinéma de demain)",
+      "funder": "Festival de Cannes",
+      "type": "Lab",
+      "region": "International",
+      "why_fit": "A four-and-a-half-month paid-for writing residence in Paris for a first or second fiction feature; PURPLE is Matthew's first feature and the script is finished.",
+      "eligibility": "Not a resident or citizen of France; under 35 on the first day of the session; one or more shorts and no more than one feature; the short or first feature must have been selected at a Category A festival; treatment pack for a first or second fiction feature; fluent English or French.",
+      "watch_out": "Hard requirement: a short or feature selected at a Category A festival (Cannes, Berlin, Venice), with no exceptions stated. Not confirmed that Quiet Father (Matthew was AD, not director) or any of his work qualifies; it probably does not. Must stay in Paris for the whole session, which clashes with the May to September 2027 shoot; the October 2027 to February 2028 session would overlap post-production. What the residence provides is not stated on the page read.",
+      "deadline": "Call for the March to July 2027 session closed 30 Sep 2026. The next call has not been published.",
+      "deadline_estimate": "2027-09",
+      "reopens": "The 53rd session (15 Mar to 31 Jul 2027) closed 30 Sep 2026; a call for the 1 Oct 2027 to 15 Feb 2028 session is expected in about spring to autumn 2027.",
+      "closed_reason": "Current call closed 30 Sep 2026; next call not yet published.",
+      "url": "https://cinemadedemain.festival-cannes.com/en/take-part/register-to-the-residence/",
+      "how_to_apply": "Create an account on the Cannes 'My Account' site, complete the online form and upload a treatment of at least 10 pages, synopsis, statement of intent, mood board, CV, proof of identity and links to previous films.",
+      "fee": "None stated",
+      "prize": "Residence in Paris (four and a half months)",
+      "festival_dates": "Sessions: 15 Mar to 31 Jul and 1 Oct to 15 Feb",
+      "premiere": "Not applicable (a development residence).",
+      "notification": "Not published",
+      "phases": [
+        "development"
+      ],
+      "evidence": [
+        "https://telefilm.ca/en/appel-inscription/cannes-festival-la-residence-for-young-filmmakers"
+      ],
+      "closed_since": "2026-12-21"
+    },
+    {
+      "id": "locarno-film-festival-locarno-residency-locarno-pro",
+      "added": "2026-12-21",
+      "added_by": "weekly",
+      "checked": "2026-12-21",
+      "priority": "C",
+      "name": "Locarno Residency (Locarno Pro)",
+      "funder": "Locarno Film Festival",
+      "type": "Lab",
+      "region": "International",
+      "why_fit": "Supports emerging filmmakers developing a first feature: a jury of three industry figures discusses the concept in August, followed by mentoring.",
+      "eligibility": "Reported: international filmmakers under 40 who have directed a short or documentary that screened at a festival.",
+      "watch_out": "Details come from secondary sources; the official 2027 call was not found. The 2026/27 call closed 5 Jun 2026; a third-party listing shows a placeholder of 5 May 2027 with event dates 6 to 9 Aug 2027, which falls during the shoot. Confirm on locarnofestival.ch before relying on any date. Eligibility depends on Matthew having directed a short that screened at a festival.",
+      "deadline": "Next call not published. Last call closed 5 Jun 2026.",
+      "deadline_estimate": "2027-06",
+      "reopens": "Last call closed 5 Jun 2026; a third-party listing suggests a 2027 call around May to June 2027.",
+      "closed_reason": "Last call closed 5 Jun 2026; next call not yet published.",
+      "url": "https://locarnofestival.ch/about/factory/residency.html",
+      "fee": "Not confirmed",
+      "prize": "Mentoring and jury feedback; no cash confirmed",
+      "festival_dates": "Residency event reported as 6 to 9 Aug 2027",
+      "premiere": "Not applicable (development).",
+      "notification": "Not confirmed",
+      "phases": [
+        "development"
+      ],
+      "evidence": [
+        "https://thenollywoodreporter.com/?p=17842"
+      ],
+      "closed_since": "2026-12-21"
+    },
+    {
+      "id": "festival-de-cannes-cannes-film-festival-feature-film-submissions-2028-edition",
+      "added": "2026-12-21",
+      "added_by": "weekly",
+      "checked": "2026-12-21",
+      "priority": "C",
+      "name": "Cannes Film Festival: feature film submissions (2028 edition)",
+      "funder": "Festival de Cannes",
+      "type": "Festival",
+      "region": "International",
+      "why_fit": "Top international festival; a 65 to 75 minute feature finished by February 2028 could be submitted, though acceptance is a long shot for a first micro-budget feature.",
+      "eligibility": "Feature films finished and not yet released; world or international premiere rules apply.",
+      "watch_out": "For the 2027 edition feature submissions close 15 Mar 2027, which PURPLE cannot meet (not finished). The 2028 call, expected around early 2028, will be reachable only if the film is finished by then. Cannes expects a world or international premiere; a small first public screening in January 2028 may count against PURPLE, so check the rules when the 2028 regulations are published, and ask before screening publicly.",
+      "deadline": "2027 edition: features by 15 Mar 2027 (not reachable). 2028 date not published.",
+      "deadline_estimate": "2028-03",
+      "reopens": "2027 edition runs 11 to 22 May 2027; the 2028 call is expected around February to March 2028.",
+      "closed_reason": "No open window for PURPLE; the 2028 call is not yet published.",
+      "url": "https://www.festival-cannes.com/en/",
+      "fee": "Not confirmed",
+      "prize": "Official Selection exposure",
+      "festival_dates": "2027 edition: 11 to 22 May 2027",
+      "premiere": "World or international premiere preferred; confirm in the 2028 rules.",
+      "notification": "Not published",
+      "phases": [
+        "distribution"
+      ],
+      "evidence": [
+        "https://telefilm.ca/en/appel-inscription/cannes-festival-la-residence-for-young-filmmakers"
+      ],
+      "closed_since": "2026-12-21"
     }
   ]
 }
