@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-21",
   "items": [
     {
       "id": "canada-council-for-the-arts-explore-and-create-artistic-creation",
@@ -110,7 +110,7 @@
       "id": "canada-council-for-the-arts-arts-across-canada-and-abroad-circulation-and-tourin",
       "added": "2026-11-16",
       "added_by": "research",
-      "checked": "2026-12-14",
+      "checked": "2026-12-21",
       "priority": "C",
       "name": "Arts Across Canada and Abroad: Circulation and Touring",
       "funder": "Canada Council for the Arts",
@@ -118,7 +118,7 @@
       "region": "Canada",
       "amount": "Amounts are set in the portal guidelines; none are shown on canadacouncil.ca.",
       "currency": "CAD",
-      "why_fit": "Could help pay for festival and screening travel in early 2028.",
+      "why_fit": "Release money for touring the finished film to presenters and festivals after 2028 completion.",
       "priorities": "Supports the touring and circulation of Canadian artists, exhibitions and works, both nationally and internationally.",
       "eligibility": "Artists, artistic groups and arts organizations from Canada with a validated applicant profile.",
       "watch_out": "You need confirmed invitations from presenters or venues. Whether a screening tour of a feature film qualifies, and the amounts, are only in the portal guidelines, so confirm with the Council. 3 Feb 2027 is the next deadline overall but is too early, because the film won't be finished; use 9 Jun 2027 for screenings from about November 2027, or 6 Oct 2027 for screenings from about March 2028. Results take about 5 months after the deadline. This is release money, not production money.",
@@ -136,7 +136,7 @@
       "evidence": [
         "https://canadacouncil.ca/funding/grants/deadlines"
       ],
-      "updated": "2026-12-07",
+      "updated": "2026-12-21",
       "updated_by": "weekly"
     },
     {
@@ -478,7 +478,7 @@
       "id": "canadian-heritage-multiculturalism-and-anti-racism-program-events-component",
       "added": "2026-11-16",
       "added_by": "research",
-      "checked": "2026-11-16",
+      "checked": "2026-12-21",
       "priority": "C",
       "name": "Multiculturalism and Anti-Racism Program: Events component",
       "funder": "Canadian Heritage",
@@ -486,11 +486,11 @@
       "region": "Canada",
       "amount": "Up to $100,000 per event per fiscal year.",
       "currency": "CAD",
-      "why_fit": "A free public screening of PURPLE with a discussion on Filipino-Canadian family, grief and belonging, co-presented with a Filipino-Canadian community group, fits the program's support for events that celebrate a community's history and culture and build intercultural understanding.",
+      "why_fit": "Could support the January 2028 community screening event.",
       "priorities": "Community-based events that promote intercultural or interfaith understanding, discussion of multiculturalism, diversity, racism and religious discrimination, or celebrate a community's history and culture (such as heritage months). Current priorities: community-led efforts to counter hate and misinformation, and gatherings that build human connection and belonging.",
       "eligibility": "Canadian not-for-profit organizations, associations and unincorporated groups; small municipalities (up to 10,000 people); Indigenous not-for-profits and governments. Events must be open to the general public.",
       "watch_out": "Individuals and for-profit companies cannot apply, so a not-for-profit or community partner (or an unincorporated not-for-profit group) must be the applicant. It pays event costs only (venue, artist and speaker fees, promotion, domestic travel, captioning and translation), not the film. Profit-making, commercial or private events, food and drink, international travel, and costs incurred before the application is received are ineligible. Financial statements and organizational documents are required. The online portal is down, so forms must be requested by email.",
-      "deadline": "For events starting 1 Dec 2027 to 31 Mar 2028 (PURPLE's January 2028 screening): intake 12 May 2027, 8:00am ET to 22 Jun 2027, 4:00pm ET. The other 2027-28 intake runs 13 Jan to 24 Feb 2027, 4:00pm ET, for events from 1 Aug to 30 Nov 2027.",
+      "deadline": "22 Jun 2027, 4:00pm ET (intake 12 May to 22 Jun 2027, for events starting 1 Dec 2027 to 31 Mar 2028; reconfirmed 21 Dec 2026). Earlier intakes: 13 Jan to 24 Feb 2027 for events starting 1 Aug to 30 Nov 2027.",
       "deadline_date": "2027-06-22",
       "opens": "2027-05-12",
       "decision": "Receipt is acknowledged within two weeks; the decision time is not stated.",
@@ -506,7 +506,9 @@
       "amount_max": 100000,
       "evidence": [
         "https://www.canada.ca/en/canadian-heritage/services/funding/multiculturalism-anti-racism/events/application-guidelines.html"
-      ]
+      ],
+      "updated": "2026-12-21",
+      "updated_by": "weekly"
     },
     {
       "id": "canadian-independent-screen-fund-for-bpoc-creators-cisf-cisf-programs-for-bpoc-c",
@@ -933,7 +935,7 @@
       "id": "film-development-council-of-the-philippines-film-philippines-office-internationa",
       "added": "2026-11-16",
       "added_by": "research",
-      "checked": "2026-12-14",
+      "checked": "2026-12-21",
       "priority": "B",
       "name": "International Co-Production Fund (ICOF), minority co-production",
       "funder": "Film Development Council of the Philippines (Film Philippines Office)",
@@ -941,9 +943,9 @@
       "region": "Philippines",
       "amount": "Feature, minority co-production: up to PHP 7 million (about CAD 160,000); majority: up to PHP 13 million. Cultural bonus of up to PHP 2 million with a passing cultural test. Non-recoupable, spent on Philippine costs through the Filipino co-producer.",
       "currency": "PHP",
-      "why_fit": "PURPLE's last act is a Filipino story shot in the Philippines with a local crew and Tagalog dialogue, which is what ICOF and its cultural bonus reward; with the local production company as minority co-producer, ICOF could pay for the whole Philippine shoot and some post.",
+      "why_fit": "Co-production money for the Philippines leg of the shoot, through a Filipino co-producer.",
       "priorities": "A selective, non-recoupable grant to grow international co-productions between Filipino and foreign producers, with real Filipino creative and technical participation; a cultural bonus rewards projects that showcase Filipino culture.",
-      "eligibility": "The applicant is a Filipino production company registered in the Philippines, active in the FDCP National Registry, with at least three publicly exhibited film or TV projects in the last five years, co-producing with an international production company. Minority track: the Filipino producer holds at least 10% of financing and the project has at least two Filipino above-the-line or three below-the-line key personnel. At least 60% of financing confirmed at application.",
+      "eligibility": "Registered Filipino production company and FDCP National Registry member with at least three film or TV projects completed and publicly exhibited in the last five years; international co-production with at least 60% of the budget confirmed at application; Filipino producer holds at least 10% (minority track). Features up to PHP 7M minority, plus ASEAN or Cultural Test bonuses (reconfirmed 21 Dec 2026).",
       "watch_out": "PURPLE cannot apply itself: it needs a qualified Filipino company as co-producer (that company applies, receives the grant and must spend it in pesos through its own books), and the Canadian partner must be a production company, so a corporation is needed. 60% of the budget must be confirmed when applying. As far as this run could tell, Canada has no audiovisual co-production treaty with the Philippines, so this would be a private co-production agreement (check Telefilm's treaty list). Cycle dates are given by month only, and a cycle is cancelled if the year's budget runs out.",
       "deadline": "Two cycles a year: Cycle 1 applications in February (results in April), Cycle 2 applications in July (results in September). Exact 2027 dates are not yet published. Submissions via the FPO's online form on Philippine working days.",
       "deadline_estimate": "2027-02",
@@ -997,7 +999,9 @@
       "evidence": [
         "https://fdcp.ph/news/fpi2026-c2-call"
       ],
-      "closed_since": "2026-11-16"
+      "closed_since": "2026-11-16",
+      "updated": "2026-12-21",
+      "updated_by": "weekly"
     },
     {
       "id": "film-development-council-of-the-philippines-film-philippines-office-film-locatio",
