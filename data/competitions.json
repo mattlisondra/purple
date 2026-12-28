@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-28",
   "items": [
     {
       "id": "page-international-screenwriting-awards-page-international-screenwriting-awards",
@@ -2307,7 +2307,7 @@
       "id": "sundance-institute-sundance-institute-feature-film-program-2027-producers-track",
       "added": "2026-11-23",
       "added_by": "weekly",
-      "checked": "2026-11-30",
+      "checked": "2026-12-28",
       "priority": "C",
       "name": "Sundance Institute Feature Film Program: 2027 Producers Track",
       "funder": "Sundance Institute",
@@ -2317,7 +2317,7 @@
       "priorities": "Supports emerging independent fiction and nonfiction producers with works-in-progress features.",
       "eligibility": "Emerging producers with a work-in-progress feature; the page does not state a Canada restriction.",
       "watch_out": "The 10 Feb 2027 deadline falls before PURPLE shoots (May 2027), so PURPLE cannot qualify this cycle. Full eligibility (footage requirements, fee) could not be read this run; the programme page was not retrievable. Watch for the 2028 cycle, around Feb 2028, when a rough cut may exist.",
-      "deadline": "10 Feb 2027 (time zone not stated on the deadlines page)",
+      "deadline": "10 Feb 2027, 6pm MT",
       "deadline_date": "2027-02-10",
       "reopens": "Next intake expected around February 2028.",
       "url": "https://www.sundance.org/deadlines",
@@ -2325,8 +2325,13 @@
         "post-production"
       ],
       "evidence": [
-        "https://www.sundance.org/deadlines"
-      ]
+        "https://www.sundance.org/deadlines",
+        "https://atomgrants.com/grant/sundance-institute-2027-feature-film-producers-track"
+      ],
+      "apply_url": "https://apply.sundance.org/prog/2027_feature_film_producers_track",
+      "festival_dates": "Feature Film Producers Lab: Ucross, Wyoming, 12 to 17 July 2027; fellowship July 2027 to July 2028",
+      "updated": "2026-12-28",
+      "updated_by": "weekly"
     },
     {
       "id": "hamptonsfilm-hamptonsfilm-screenwriters-lab",
@@ -2975,6 +2980,97 @@
         "https://telefilm.ca/en/appel-inscription/cannes-festival-la-residence-for-young-filmmakers"
       ],
       "closed_since": "2026-12-21"
+    },
+    {
+      "id": "sinag-maynila-film-festival-sinag-maynila-independent-film-festival-10th-edition",
+      "added": "2026-12-28",
+      "added_by": "weekly",
+      "checked": "2026-12-28",
+      "priority": "C",
+      "name": "Sinag Maynila Independent Film Festival (10th edition, 2028): full-length features",
+      "funder": "Sinag Maynila Film Festival",
+      "type": "Festival",
+      "region": "Philippines",
+      "why_fit": "A Manila independent festival that takes completed Filipino-made features for free; PURPLE ends in the Philippines, is shot there in September 2027 with a local crew and is directed by a Filipino-Canadian, so a Philippine screening could build its home audience.",
+      "priorities": "Open to Filipino filmmakers nationwide submitting completed films: features of about 70 to 120 minutes, shorts and documentaries. Screeners need English subtitles.",
+      "eligibility": "Filipino filmmakers; completed film.",
+      "watch_out": "The 9th edition (2027) call closed 30 Nov 2026, before PURPLE is finished. The 10th edition call is expected about May to November 2027, so a finished film will not exist yet. Whether a diaspora director qualifies as a 'Filipino filmmaker', and the premiere rules and prizes, are not stated in the call I found; ask the festival. A first public screening in Toronto in January 2028 may matter if the festival wants a Philippine or world premiere. Dates, prizes and premiere rule could not be confirmed.",
+      "deadline": "Next call not published. The 9th edition closed 30 Nov 2026, 11:59pm Philippine time; the 10th is expected to close in late 2027 (not yet confirmed).",
+      "deadline_estimate": "2027-11",
+      "reopens": "9th edition call opened May 2026 and closed 30 Nov 2026; the 10th edition call is expected in 2027.",
+      "url": "https://www.lionheartv.net/2026/05/sinag-maynila-film-festival-opens-call-for-entries-for-9th-edition/",
+      "how_to_apply": "Fill in the online entry form and send a private Vimeo or Google Drive screener with English subtitles, plus the trailer. Incomplete entries are not accepted.",
+      "fee": "Free (9th edition)",
+      "premiere": "Not stated in the call",
+      "phases": [
+        "distribution"
+      ],
+      "evidence": [
+        "https://www.lionheartv.net/2026/05/sinag-maynila-film-festival-opens-call-for-entries-for-9th-edition/",
+        "https://mb.com.ph/2026/03/15/sinag-maynila-returns-with-six-feature-films-record-number-of-student-entries"
+      ]
+    },
+    {
+      "id": "osaka-asian-film-festival-osaka-asian-film-festival-2028-competition-and-feature",
+      "added": "2026-12-28",
+      "added_by": "weekly",
+      "checked": "2026-12-28",
+      "priority": "C",
+      "name": "Osaka Asian Film Festival 2028: Competition and feature sections",
+      "funder": "Osaka Asian Film Festival",
+      "type": "Festival",
+      "region": "International",
+      "why_fit": "Free to enter, takes Asian and Asia-related features, and a Filipino-Canadian road movie ending in the Philippines is Asia-related. Its Competition requires only a Japanese premiere, so it can follow a Toronto and North American run.",
+      "priorities": "Showcases new Asian films, with a competition section for features of 60 minutes or more completed on or after a fixed date.",
+      "eligibility": "Films produced in Asian countries or regions, or Asia-related; features 60 minutes or longer; completed within roughly the last two years.",
+      "watch_out": "The 2027 call (festival 5 to 14 Mar 2027) closed 23 Nov 2026, so PURPLE's chance is the 2028 call, expected about November 2027, before the film is finished (finishing is February 2028). The 2027 call needs a completed film; a rough-cut rule was not stated. Premiere: must not have been shown publicly in Japan (Competition) before the festival; a January 2028 Toronto screening does not break that, but confirm in the 2028 rules. Deadline for 2028 is an estimate from the 2027 call.",
+      "deadline": "Next call not published. The 2027 feature deadline was 23 Nov 2026, 11:59pm JST (shorts 6 Nov 2026).",
+      "deadline_estimate": "2027-11",
+      "reopens": "2027 call closed 23 Nov 2026; the 2028 call is expected in autumn 2027.",
+      "url": "https://oaff.jp/en/news/2027-submissions/",
+      "fee": "Free",
+      "prize": "Competition awards (not detailed on the call page)",
+      "festival_dates": "2027 edition: 5 to 14 March 2027, Osaka",
+      "premiere": "Competition: no public screening in Japan before 14 Mar 2027 (2027 rule). Other sections: no screening in Osaka before the festival.",
+      "notification": "Not stated",
+      "phases": [
+        "distribution"
+      ],
+      "evidence": [
+        "https://oaff.jp/en/news/2027-submissions/"
+      ]
+    },
+    {
+      "id": "far-east-film-festival-udine-with-telefilm-canada-focus-asia-lab-udine-telefilm",
+      "added": "2026-12-28",
+      "added_by": "weekly",
+      "checked": "2026-12-28",
+      "priority": "C",
+      "name": "Focus Asia Lab, Udine (Telefilm Canada delegation for Canadian producers)",
+      "funder": "Far East Film Festival (Udine) with Telefilm Canada",
+      "type": "Lab",
+      "region": "International",
+      "why_fit": "Telefilm and Focus Asia send up to four Canadian producers to Udine to meet Asian financiers and sales agents, with costs covered. PURPLE's producers (Johnson Luong, Dinitha Vithanage, Brandon Worden) could use it to find Asian and Philippine co-production or distribution partners.",
+      "priorities": "Co-production between Canada and Asia, especially Japan, Korea and Southeast Asia; access to the Asian market.",
+      "eligibility": "Canadian producers interested in Asian co-production. Further criteria not published on the Telefilm page.",
+      "watch_out": "The 2027 call is not published yet; 2026 closed 9 Mar 2026 for the event of 27 to 29 Apr 2026, so the 2027 call is likely about March 2027 (estimate only). It is for producers, not directors, and a producer may need a company; Telefilm's page lists no other criteria. Not a funding source, only meetings. Not a public screening, so it does not affect premiere status.",
+      "deadline": "2027 call not published. 2026 deadline was 9 Mar 2026.",
+      "deadline_estimate": "2027-03",
+      "reopens": "2026 call closed 9 Mar 2026; 2027 expected in early 2027.",
+      "url": "https://telefilm.ca/en/appel-inscription/focus-asia-2026-far-east-film-festival",
+      "contact_email": "savine.wong@telefilm.ca",
+      "contact_source": "https://telefilm.ca/en/appel-inscription/focus-asia-2026-far-east-film-festival",
+      "fee": "None. Telefilm covers the participation fee, four hotel nights, meals and transfers, plus up to CAD 900 travel.",
+      "prize": "Meetings with Asian market players and access to Focus Asia (no cash)",
+      "festival_dates": "Udine, Italy; 2026 edition 27 to 29 April",
+      "premiere": "Not applicable",
+      "phases": [
+        "development",
+        "post-production"
+      ],
+      "evidence": [
+        "https://telefilm.ca/en/appel-inscription/focus-asia-2026-far-east-film-festival"
+      ]
     }
   ]
 }
