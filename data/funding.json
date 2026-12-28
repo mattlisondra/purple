@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-28",
   "items": [
     {
       "id": "canada-council-for-the-arts-explore-and-create-artistic-creation",
@@ -48,7 +48,7 @@
       "id": "canada-council-for-the-arts-arts-across-canada-and-abroad-micro-grants",
       "added": "2026-11-16",
       "added_by": "research",
-      "checked": "2026-12-14",
+      "checked": "2026-12-28",
       "priority": "C",
       "name": "Arts Across Canada and Abroad: Micro-grants",
       "funder": "Canada Council for the Arts",
@@ -62,7 +62,7 @@
       "watch_out": "The program is about career development and travel to share work. It is not described as covering production travel, so put the costs of shooting in Alberta and the Philippines in an Artistic Creation budget instead. The maximum amount and eligible costs are only in the portal (not confirmed on canadacouncil.ca). You need a validated profile, and the application must go in before the activity or departure date.",
       "deadline": "Rolling: any time before the start date of your project or activity, or your departure date. Results usually come within 4 months of submitting, so apply at least 4 months ahead.",
       "decision": "Usually within 4 months of submitting.",
-      "url": "https://canadacouncil.ca/funding/grants/arts-across-canada-and-abroad",
+      "url": "https://canadacouncil.ca/funding/grants/arts-across-canada",
       "apply_url": "https://cca-internal-cac-interne.my.site.com/s/fundingopportunity/119JQ000003Vz5XYAS/6601?language=en_US",
       "how_to_apply": "Create a portal account and get the applicant profile validated (up to 15 business days). Open the Micro-grants funding opportunity, preview the questions, and submit at least 4 months before the activity or departure.",
       "phases": [
@@ -74,13 +74,15 @@
       "evidence": [
         "https://canadacouncil.ca/funding/grants/deadlines",
         "https://canadacouncil.ca/funding/grants/upcoming-funding-opportunities/micro-grants"
-      ]
+      ],
+      "updated": "2026-12-28",
+      "updated_by": "weekly"
     },
     {
       "id": "canada-council-for-the-arts-arts-across-canada-and-abroad-representation-and-pro",
       "added": "2026-11-16",
       "added_by": "research",
-      "checked": "2026-12-14",
+      "checked": "2026-12-28",
       "priority": "C",
       "name": "Arts Across Canada and Abroad: Representation and Promotion",
       "funder": "Canada Council for the Arts",
@@ -94,7 +96,7 @@
       "watch_out": "This is only useful after the film is finished, so it does nothing for the production gap. Amounts, eligible costs and applicant types are only in the portal. Apply before departure; results take about 4 months.",
       "deadline": "Rolling: any time before your departure date. Results usually come within 4 months of submitting.",
       "decision": "Usually within 4 months of submitting.",
-      "url": "https://canadacouncil.ca/funding/grants/arts-across-canada-and-abroad",
+      "url": "https://canadacouncil.ca/funding/grants/arts-across-canada",
       "apply_url": "https://cca-internal-cac-interne.my.site.com/s/fundingopportunity/119JQ000003Vz5WYAS/6602?language=en_US",
       "how_to_apply": "Through the Canada Council portal with a validated profile. Submit at least 4 months before the trip, with the invitation or market accreditation and a promotion plan.",
       "phases": [
@@ -104,13 +106,15 @@
       "rolling": true,
       "evidence": [
         "https://canadacouncil.ca/funding/grants/deadlines"
-      ]
+      ],
+      "updated": "2026-12-28",
+      "updated_by": "weekly"
     },
     {
       "id": "canada-council-for-the-arts-arts-across-canada-and-abroad-circulation-and-tourin",
       "added": "2026-11-16",
       "added_by": "research",
-      "checked": "2026-12-21",
+      "checked": "2026-12-28",
       "priority": "C",
       "name": "Arts Across Canada and Abroad: Circulation and Touring",
       "funder": "Canada Council for the Arts",
@@ -126,7 +130,7 @@
       "deadline_date": "2027-02-03",
       "decision": "Usually within 5 months of the deadline.",
       "reopens": "Three deadlines a year; after 6 Oct 2027 the next ones are expected in early 2028.",
-      "url": "https://canadacouncil.ca/funding/arts-across-canada-and-abroad",
+      "url": "https://canadacouncil.ca/funding/grants/arts-across-canada/circulation-and-touring",
       "apply_url": "https://cca-internal-cac-interne.my.site.com/s/fundingopportunity/119JQ000003Vz5bYAC/6604?language=en_US",
       "how_to_apply": "Through the Canada Council portal with a validated profile. Line up written invitations from presenters (community centres, festivals, cinemas) on the route before the deadline.",
       "phases": [
@@ -136,14 +140,14 @@
       "evidence": [
         "https://canadacouncil.ca/funding/grants/deadlines"
       ],
-      "updated": "2026-12-21",
+      "updated": "2026-12-28",
       "updated_by": "weekly"
     },
     {
       "id": "telefilm-canada-talent-to-watch-filmmaker-apply-direct-stream",
       "added": "2026-11-16",
       "added_by": "research",
-      "checked": "2026-12-14",
+      "checked": "2026-12-28",
       "priority": "B",
       "name": "Talent to Watch: Filmmaker Apply-Direct Stream",
       "funder": "Telefilm Canada",
@@ -158,7 +162,7 @@
       "deadline": "2026-27 intake: opened 14 Apr 2026, 8:00am EDT; closed 28 Apr 2026, 11:59pm EDT. 2027-28 dates are not yet published.",
       "deadline_estimate": "2027-04",
       "decision": "Telefilm aims to decide within 80 business days of the closing date for complete applications.",
-      "reopens": "The last intake ran 14 to 28 April 2026; the next is expected in April 2027 (fiscal 2027-28). Re-checked 14 Dec 2026: Telefilm's page still shows only the 2026-27 window; the partner list was updated 23 Nov 2026; Telefilm aims to decide within 80 business days of closing.",
+      "reopens": "The last intake ran 14 to 28 April 2026; the next is expected in April 2027 (fiscal 2027-28). Re-checked 28 Dec 2026: Telefilm's page still shows only the 2026-27 window and no Industry Partner call dates; the 2026-27 guide sets a maximum of $250,000 for fiction features. Budget 2026 (8 Nov 2026) added $600M across Telefilm, CMF and four other bodies, so amounts may change.",
       "closed_reason": "2026-27 intake closed 28 Apr 2026.",
       "url": "https://telefilm.ca/en/financing/talent-to-watch",
       "apply_url": "https://telefilm.ca/en/log-in",
@@ -227,7 +231,7 @@
         "https://www.reelasian.com/industry/telefilm-talent-to-watch/"
       ],
       "closed_since": "2026-11-16",
-      "updated": "2026-12-14",
+      "updated": "2026-12-28",
       "updated_by": "weekly"
     },
     {
@@ -546,7 +550,7 @@
       "id": "ontario-arts-council-media-artists-creation-projects-emerging",
       "added": "2026-11-16",
       "added_by": "research",
-      "checked": "2026-12-14",
+      "checked": "2026-12-28",
       "priority": "A",
       "name": "Media Artists: Creation Projects (Emerging)",
       "funder": "Ontario Arts Council",
@@ -561,7 +565,7 @@
       "deadline": "Two deadlines a year, 1 p.m. ET. The 2026 deadlines were 17 March and 8 October 2026; 2027 dates are not yet published. The form appears in Nova about two months before each deadline.",
       "deadline_estimate": "2027-03",
       "decision": "About four and a half months after the deadline.",
-      "reopens": "Last deadline closed 8 Oct 2026 (the one before was 17 Mar 2026). Next expected March 2027, then October 2027; watch OAC's Grant Program Deadlines page.",
+      "reopens": "Last deadline closed 8 Oct 2026 (the one before was 17 Mar 2026). Next expected March 2027, then October 2027. Re-checked 28 Dec 2026: no 2027 dates published yet; OAC is closed 25 Dec 2026 to 1 Jan 2027.",
       "closed_reason": "The 8 October 2026 deadline has passed and OAC has not yet published its 2027 dates.",
       "url": "https://www.arts.on.ca/grants/media-artists-creation-projects",
       "apply_url": "https://grants.arts.on.ca/s_Login.jsp",
@@ -651,7 +655,9 @@
         "https://www.arts.on.ca/grants/general-granting-information/grant-program-deadlines-and-important-dates",
         "https://www.arts.on.ca/grants/general-granting-information/guide-to-oac-project-programs/questions-%E2%80%93-activity-projects"
       ],
-      "closed_since": "2026-11-16"
+      "closed_since": "2026-11-16",
+      "updated": "2026-12-28",
+      "updated_by": "weekly"
     },
     {
       "id": "toronto-arts-council-media-artists-program-creation",
@@ -809,7 +815,7 @@
       "id": "ontario-creates-ip-fund-linear-content-stream-development-and-production",
       "added": "2026-11-16",
       "added_by": "research",
-      "checked": "2026-11-16",
+      "checked": "2026-12-28",
       "priority": "C",
       "name": "IP Fund: Linear Content Stream (Development and Production)",
       "funder": "Ontario Creates",
@@ -824,7 +830,7 @@
       "deadline": "Two deadlines a year, 5 p.m. ET. The 2026-27 deadlines were 21 April 2026 and 22 September 2026; 2027-28 dates are not yet published.",
       "deadline_estimate": "2027-04",
       "decision": "Within 16 weeks of the deadline.",
-      "reopens": "Last deadline closed 22 Sep 2026; next expected April 2027 under new 2027-28 guidelines.",
+      "reopens": "Last deadline closed 22 Sep 2026; next expected April 2027 under new 2027-28 guidelines. Re-checked 28 Dec 2026: no 2027-28 dates published yet.",
       "closed_reason": "Both 2026-27 deadlines have passed.",
       "url": "https://www.ontariocreates.ca/investment-programs/content-creation/intellectual-property-fund",
       "apply_url": "https://apply.ontariocreates.ca/",
@@ -841,7 +847,9 @@
         "https://www.ontariocreates.ca/our-sectors/film-tv/film-fund",
         "https://www.ontariocreates.ca/uploads/Industry_Initiatives/ENG/Content-and-Marketing/IDM-Fund/IDM-Futures/Futures-Forward-Guidelines-EN.pdf"
       ],
-      "closed_since": "2026-11-16"
+      "closed_since": "2026-11-16",
+      "updated": "2026-12-28",
+      "updated_by": "weekly"
     },
     {
       "id": "ontario-creates-ontario-film-and-television-tax-credit-ofttc",
@@ -1007,7 +1015,7 @@
       "id": "film-development-council-of-the-philippines-film-philippines-office-film-locatio",
       "added": "2026-11-16",
       "added_by": "research",
-      "checked": "2026-11-16",
+      "checked": "2026-12-28",
       "priority": "C",
       "name": "Film Location Incentive Program (FLIP)",
       "funder": "Film Development Council of the Philippines (Film Philippines Office)",
@@ -1032,17 +1040,17 @@
       ],
       "currency": "PHP",
       "deadline_estimate": "2027-02",
-      "reopens": "Next expected Cycle 1 in February 2027.",
+      "reopens": "Next expected Cycle 1 in February 2027 (page says applications in February, evaluation in March, announcements in April). Re-checked 28 Dec 2026: no exact 2027 dates yet; the Film Philippines home page now mentions three application cycles a year.",
       "guidelines_url": "https://drive.google.com/file/d/1zU12cMN5RdF9OJXIrotPbhXSFr9UTuYd/view?usp=sharing",
       "amount_max": 30000000,
-      "updated": "2026-11-16",
-      "updated_by": "research"
+      "updated": "2026-12-28",
+      "updated_by": "weekly"
     },
     {
       "id": "film-development-council-of-the-philippines-createphfilms-fund-for-small-budget",
       "added": "2026-11-16",
       "added_by": "research",
-      "checked": "2026-11-16",
+      "checked": "2026-12-28",
       "priority": "C",
       "name": "CreatePHFilms: Fund for Small Budget Production",
       "funder": "Film Development Council of the Philippines",
@@ -1056,7 +1064,7 @@
       "watch_out": "Several hurdles: the applicant must be Filipino (confirm whether a Filipino-Canadian with dual citizenship qualifies), the applicant company must be registered in the Philippines with a business permit and BIR registration, and the release plan must target Philippine audiences. The page contradicts itself on runtime (one line accepts mid-length films of 40 to 79 minutes, another excludes films under 79 minutes), which matters for a 65 to 75 minute film. Whether the grant must be spent in the Philippines is not stated.",
       "deadline": "Two cycles a year. 2026: Cycle 1 ran 6 to 23 February 2026; Cycle 2 closed 24 August 2026. 2027 dates are not yet published.",
       "deadline_estimate": "2027-02",
-      "reopens": "Last window closed 24 Aug 2026; next expected Cycle 1 in February 2027.",
+      "reopens": "Last window closed 24 Aug 2026; next expected Cycle 1 in February 2027. Re-checked 28 Dec 2026: no 2027 dates yet.",
       "closed_reason": "The 2026 Cycle 2 window closed 24 August 2026.",
       "url": "https://fdcp.ph/programs/production-support/fund-small-budget-production",
       "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLSfRhnBnhcZ1brfWRm5b0aFudils9_rQimFaDmOeTnqbCyHgJQ/viewform",
@@ -1112,7 +1120,9 @@
         "https://fdcp.ph/news/createphfilms-c12026",
         "https://fdcp.ph/news/createphfilms-continues-cycle-2-support-local-filmmakers"
       ],
-      "closed_since": "2026-11-16"
+      "closed_since": "2026-11-16",
+      "updated": "2026-12-28",
+      "updated_by": "weekly"
     },
     {
       "id": "national-commission-for-culture-and-the-arts-ncca-philippines-competitive-grants",
@@ -1554,7 +1564,7 @@
       "id": "purin-pictures-purin-film-fund-thailand-purin-production-fund",
       "added": "2026-11-16",
       "added_by": "research",
-      "checked": "2026-11-16",
+      "checked": "2026-12-28",
       "priority": "C",
       "name": "Purin Production Fund",
       "funder": "Purin Pictures (Purin Film Fund), Thailand",
@@ -1569,7 +1579,7 @@
       "deadline": "Two sessions a year. The usual spring session opens 1 Feb and closes 1 Mar, 23:59 (GMT+7), with decisions on 1 May. 2027 dates are not yet posted. The fall 2026 session closed 1 Sept 2026.",
       "deadline_estimate": "2027-03",
       "decision": "About 2 months after the deadline (spring decisions on 1 May; fall results on 1 Nov).",
-      "reopens": "The spring session is expected to open around 1 Feb 2027 with a 1 March 2027 deadline, following the fund's published spring and fall pattern.",
+      "reopens": "The spring session is expected to open around 1 Feb 2027 with a 1 March 2027 deadline, following the fund's published pattern. Re-checked 28 Dec 2026: not yet confirmed for 2027. Eligibility says the director must be a citizen of a Southeast Asian country and the production company registered in one, so PURPLE likely cannot apply unless Matthew holds Philippine citizenship with a Philippine company.",
       "closed_reason": "The fall 2026 session closed 1 Sept 2026; spring 2027 dates are not yet posted.",
       "url": "https://www.purin.org/funds/production-fund/",
       "how_to_apply": "Apply in English through the Jotform application linked on the Production Fund page.",
@@ -1662,7 +1672,9 @@
       "evidence": [
         "https://purin.org/"
       ],
-      "closed_since": "2026-11-16"
+      "closed_since": "2026-11-16",
+      "updated": "2026-12-28",
+      "updated_by": "weekly"
     },
     {
       "id": "ontario-arts-foundation-tom-phillips-prize-media-arts",
@@ -2371,18 +2383,18 @@
       "id": "telefilm-canada-production-program-english-language-window-for-budgets-under-3-5",
       "added": "2026-11-16",
       "added_by": "weekly",
-      "checked": "2026-12-14",
+      "checked": "2026-12-28",
       "priority": "C",
       "name": "Production Program: English-language window for budgets under $3.5M",
       "funder": "Telefilm Canada",
       "type": "Grant",
       "region": "Canada",
       "why_fit": "PURPLE's $47,335 budget sits far under the $3.5M line, and this is Telefilm's regular feature-film production window for English-language projects; a Canadian company with PURPLE as its project could use it after Talent to Watch.",
-      "watch_out": "Applicants must be Canadian audiovisual production companies with a head office in Canada, so PURPLE needs a corporation first. Only one submission per fiscal year. Decision around mid-June 2027 comes after the May 2027 shoot starts, so it fits post-production or a later phase better. Telefilm's page gave no amounts or a distributor rule; read the Guidelines and Essential Information Guide.",
+      "watch_out": "Telefilm requires a distributor declaration and performance-score form (new versions 9 Nov 2026) and a corporate applicant, which PURPLE does not yet have; read the 13 Nov 2026 guidelines first.",
       "deadline": "Window opens 26 Jan 2027, 8:00am EST and closes 9 Feb 2027, 11:59pm EST (English, budgets under $3.5M). Dates reconfirmed 7 Dec 2026; Telefilm updated the Guidelines and Essential Information Guide on 13 Nov 2026, so read the new versions.",
       "deadline_date": "2027-02-09",
       "opens": "2027-01-26",
-      "decision": "About mid-June 2027.",
+      "decision": "Approximate decision date mid-June 2027 (Telefilm page, re-checked 28 Dec 2026).",
       "reopens": "Telefilm runs several windows a year; the next English under-$3.5M window after this one is not published yet.",
       "url": "https://telefilm.ca/en/financing/production-program",
       "apply_url": "https://telefilm.ca/en/financing/production-program",
@@ -2394,7 +2406,7 @@
       "evidence": [
         "https://telefilm.ca/en/we-finance-and-support/program-deadline"
       ],
-      "updated": "2026-12-07",
+      "updated": "2026-12-28",
       "updated_by": "weekly"
     },
     {
@@ -2510,7 +2522,7 @@
       "id": "canada-media-fund-program-for-black-and-racialized-communities",
       "added": "2026-11-30",
       "added_by": "weekly",
-      "checked": "2026-11-30",
+      "checked": "2026-12-28",
       "priority": "B",
       "name": "Program for Black and Racialized Communities",
       "funder": "Canada Media Fund",
@@ -2522,7 +2534,7 @@
       "watch_out": "Applicant must be a company, and the CMF normally requires a broadcaster or distributor commitment. PURPLE has neither yet, and its $47k budget is far below typical awards (19 projects shared $10.16M in 2026-27). Next window not published.",
       "deadline": "The 2026-27 Production (Selective) window ran 19 May to 8 Jun 2026; the 2027-28 dates are not published yet.",
       "deadline_estimate": "2027-05",
-      "reopens": "Last window 19 May to 8 Jun 2026; the next is expected around May 2027 and is not yet announced.",
+      "reopens": "Last window 19 May to 8 Jun 2026; the next is expected around May 2027 and is not yet announced. Re-checked 28 Dec 2026: page still shows only 2026-27 dates.",
       "url": "https://cmf-fmc.ca/program/program-for-racialized-communities/",
       "guidelines_url": "https://cmf-fmc.ca/program/program-for-racialized-communities/",
       "how_to_apply": "Read the guidelines and Appendix A, prepare the required documents, and apply through the CMF portal (PERSONA-ID registration needed).",
@@ -2531,7 +2543,9 @@
       ],
       "evidence": [
         "https://cmf-fmc.ca/news/cmf-to-invest-10m-in-19-projects-led-by-black-racialized-creators/"
-      ]
+      ],
+      "updated": "2026-12-28",
+      "updated_by": "weekly"
     },
     {
       "id": "reelworld-screen-institute-access-reelworld-wage-subsidy-program",
