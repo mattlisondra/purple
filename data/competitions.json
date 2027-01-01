@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2027-01-01",
   "items": [
     {
       "id": "page-international-screenwriting-awards-page-international-screenwriting-awards",
@@ -500,7 +500,7 @@
       "id": "chilliwack-independent-film-festival-pitch-sessions-telefilm-talent-to-watch-nom",
       "added": "2026-11-16",
       "added_by": "research",
-      "checked": "2026-11-16",
+      "checked": "2027-01-01",
       "priority": "C",
       "name": "Pitch Sessions (Telefilm Talent to Watch nomination)",
       "funder": "Chilliwack Independent Film Festival",
@@ -514,7 +514,7 @@
       "watch_out": "Timing does not fit this shoot: the 2026 round closed and its winner applies to Telefilm in April 2027. The next round would close around May 2027 and lead to the 2028 Talent to Watch window, after PURPLE has shot. Finalists must be in Chilliwack, BC, for three days in late October at their own travel cost.",
       "deadline": "2026 round closed: regular 3 May 2026, late 26 Jul 2026. The next round is expected to follow the same pattern.",
       "deadline_estimate": "2027-05",
-      "reopens": "2026 submissions closed 26 Jul 2026 (pitch 24 Oct 2026); the next round is expected to open in spring 2027.",
+      "reopens": "A 2027 round is listed on FilmFreeway (early-bird 28 Mar, regular 30 May, final 4 Jul 2027; notification 27 Aug 2027). Seen in a search snippet only; confirm on the festival page before relying on these dates.",
       "closed_reason": "2026 round closed",
       "url": "https://www.ciff.ca/attend/pitch-sessions",
       "apply_url": "https://form.jotform.com/260595261703255",
@@ -559,9 +559,12 @@
       ],
       "evidence": [
         "https://www.ciff.ca/attend/pitch-sessions",
-        "https://form.jotform.com/260595261703255"
+        "https://form.jotform.com/260595261703255",
+        "https://filmfreeway.com/PitchsSessions"
       ],
-      "closed_since": "2026-11-16"
+      "closed_since": "2026-11-16",
+      "updated": "2027-01-01",
+      "updated_by": "daily"
     },
     {
       "id": "busan-international-film-festival-asian-contents-film-market-asian-project-marke",
